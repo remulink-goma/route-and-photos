@@ -950,3 +950,182 @@ La licence MIT couvre le système lui-même (code et modèles). Les clips audio,
 
 
 La version carte utilise Leaflet (BSD 2-Clause) ; garde son attribution, s'il te plaît.
+
+## Deutsch
+
+
+**Route und Fotos** ist ein kleiner Web-Player, der Kartendaten wie ein Bildformat behandelt: Eine Route (eine Linie) läuft hindurch, und die Fotos erscheinen der Reihe nach entlang des Weges.
+
+
+- Es begann als eine Art, Spaziergänge zu zeigen: eine Route auf einer Karte, mit den unterwegs aufgenommenen Fotos (`map/`).
+
+- Die Bühne muss keine Karte sein. Jede Fläche mit einer Reihenfolge (Koordinaten) geht: `timeline/` legt stattdessen die Albumcover entlang einer Jahresachse.
+
+- Die Daten vorzubereiten — ein Bild ins Kartenformat umzuwandeln, Route und Koordinaten auszurichten, die Fotos zu platzieren — ist dafür gedacht, von der KI auf der empfangenden Seite gemacht zu werden.
+
+- Was die Route entlangläuft, müssen keine Fotos sein. `album/` reiht die Video-Miniaturen nach der Trackreihenfolge eines Albums; tippe eine an, und das Video dieses Tracks wird abgespielt. Man kann auch, der Route folgend, einen einzigen Tonfaden abspielen, der die Tracks der Reihe nach verbindet.
+
+
+So einfach ist alles, was zu tun ist:
+
+
+- Drücke auf Play, und die Route (oder der Zeitleisten-Zeiger) läuft los.
+
+- Die Fotos erscheinen während des Abspielens der Reihe nach.
+
+- Tippe ein Foto an, um es in Vollbild zu sehen; tippe noch einmal, um es zu schließen.
+
+- Die Zeitleisten- und Album-Versionen lassen sich auch an der Linie entlang ziehen; an jeder Position wird genau eine Karte angezeigt.
+
+
+Guide-Seite auf Deutsch: [Erstelle eine Seite für deinen eigenen Spaziergang](https://remulinkgoma.web.fc2.com/de.html)
+
+
+### Funktionierende Beispiele, live
+
+
+- Spaziergänge: https://remulink-goma.github.io/route-and-photos/map/
+
+- Zeitleiste: https://remulink-goma.github.io/route-and-photos/timeline/
+
+- Album: https://remulink-goma.github.io/route-and-photos/album/
+
+- Alle Alben im Überblick: https://remulink-goma.github.io/route-and-photos/albums-intro/
+
+- Platzierungsbeispiel (fiktive Startseite): https://remulink-goma.github.io/route-and-photos/top-sample.html
+
+
+Im Einsatz auf: [https://remu.jp/](https://remu.jp/) (die Fenster der Hauptseite und jede Seite im Betrieb)
+
+
+![Ein Spaziergang (System „Route und Fotos")](images/map.jpg)
+
+Einführungsartikel (auf Japanisch): [Qiita](https://qiita.com/remulink-goma/items/fcf1c94343aa78b56c22) / [Zenn](https://zenn.dev/remulink_goma/articles/8bc34230a31d59)
+
+Die Geschichte seiner Entstehung, in der Notiz der Werbeverantwortlichen (auf Japanisch): [「ルートと写真」という仕組みを作りました](https://note.com/remulink_goma/n/n2d51f09fe441)
+
+
+## Über dieses Projekt
+
+
+**Route und Fotos** ist eine Art, eine Seite für einen Spaziergang zu bauen, und zugleich ein Versuch, die Entwicklung selbst für alle zu öffnen.
+
+
+Früher gehörte das Programmieren nur den Leuten, die es lernten und sich die Technik aneigneten. Hier funktioniert es anders: Die Person macht das Konzept und die Bewertungen, und ihre eigene KI macht die Umsetzung. Übergeben wird keine fertige App, sondern ein komplettes Set, das deine eigene KI in dasselbe verwandeln kann.
+
+
+Du brauchst nur ein Telefon, die Aufzeichnung und die Fotos deines eigenen Spaziergangs und dein eigenes Gefühl dafür, wie es aussehen sollte. Diese Seite und das System selbst wurden genau mit dieser Arbeitsteilung gemacht. Ob dieser Versuch die Leute erreicht, hängt jetzt von den Personen ab, die ihn benutzen.
+
+
+## Verfügbarkeit (Stand: Dezember 2026)
+
+
+[Stand: Dezember 2026] Muse, die in diesem Guide verwendete kostenlose KI, ist nur in vier Ländern verfügbar: den USA, Kanada, Japan und Singapur. Deutschland, Österreich und die Schweiz gehören nicht dazu. Was zählt, ist nicht die Sprache, die du sprichst, sondern das Land, in dem du lebst. Ähnliche Arbeits-Agenten gibt es auch von anderen Firmen, aber die meisten sind kostenpflichtig. Diese Seite wird aktualisiert, sobald die Verfügbarkeit wächst.
+
+
+## Zwei Arten von Nutzern
+
+
+Es gibt, grob gesagt, zwei Arten von Personen, die dieses Set benutzen.
+
+
+Ein Typ begnügt sich mit dem Beispiel, wie es ist. Die Spaziergang-Seiten sind meist von diesem Typ: Du folgst den Schritten, setzt deine eigene Aufzeichnung und deine Fotos ein, und heraus kommt eine Seite in derselben Form. Wenig Stellen, an denen man zögert, sind das Gute an dieser Form.
+
+
+Der andere Typ fängt mit der Absicht an, die Dinge auf seine Weise zu ändern. „Alle Alben im Überblick", die „Album-Vorschau" und die „Album-Chronik" des Musikers sind von diesem Typ: Es fängt damit an zu entscheiden, wie man seinen eigenen Musikkatalog vorstellt. Das Beispiel wird nicht als fertige Form übergeben, sondern als Ausgangspunkt.
+
+
+Keine ist der anderen überlegen. Die Gabelung am Eingang — wie das Beispiel machen, oder auf eigene Weise ändern — sind genau diese zwei Typen. Die Person entscheidet, die KI baut: Diese Aufteilung ist bei beiden Typen dieselbe.
+
+
+### So benutzt du es
+
+
+Gib diesen ganzen Ordner, zusammen mit deinen Daten, an deine eigene KI (einen Agenten, der mit Code und Dateien arbeiten kann, wie Muse) und bitte sie, deine eigene zu bauen. Die Daten in den Beispielen sind die Spezifikation: Es gibt kein separates Handbuch.
+
+
+Wenn du nicht weißt, worum du zuerst bitten sollst, gib deiner KI, so wie er ist, diesen Anfragetext. Dieses System selbst wurde mit derselben Arbeitsteilung gebaut: Konzept und Entscheidungen von der Person; Umsetzung von der KI. Es ist keine App, die fertig ist, wenn du Daten hineinsteckst. Es ist die Entwicklung mit einer KI selbst.
+
+
+​```
+
+Du bist die Person, die das System „Route und Fotos" umsetzt. Konzept und Entscheidungen sind meine (die der Person); die Umsetzung ist deine.
+
+
+Lies zuerst das README dieses Ordners. Führe dann das Beispiel aus (die Kartenseite in map/) und prüfe, was passiert, wenn man auf den Play-Knopf drückt.
+
+
+Baue danach eine Seite mit meinen Daten. Ich gebe dir:
+
+- eine Routendatei (TCX, GPX oder jede Datei mit einer aufgezeichneten Route)
+
+- ein paar unterwegs aufgenommene Fotos
+
+
+Frage mich, bevor du anfängst, was ich bevorzuge: die einfache Art — die Beispielseite so kopieren, wie sie ist, und nur meine Daten ändern — oder auf meine Weise bauen und unterwegs Dinge ändern. Frage mich auch, bevor du anfängst, was aus der fertigen Seite werden soll: sie nur in meinem Telefon ansehen, oder einen Hosting-Ort erstellen, damit auch andere Leute sie sehen können. Wenn ich die Form „nur im Telefon" wähle, packe die Fotos und die Daten in eine einzige HTML-Datei und gib sie mir: eine Form, die ich behalten und einfach zum Ansehen öffnen kann (diese Form ist auf Android bestätigt; auf dem iPhone ist sie noch nicht getestet, also weiß man nicht, ob sie funktioniert. Wenn sie nicht funktioniert, führe mich zu einer gehosteten Form, wie Neocities oder GitHub Pages, und sage mir, ich solle in den Kommentaren zum Demovideo oder an ähnlicher Stelle erzählen, wie es gelaufen ist). Sage mir auch, dass der Kommentar von mir oder von dir geschrieben werden kann. Wenn ich das Hosting und dann die private Form (passwortgeschützt) wähle, lege alle Dateien der Seite in den passwortgeschützten Bereich und sage mir ehrlich, dass dieser Verschluss einfach ist, keine starke Sicherheit. Wenn ich die einfache Art wähle, benutze den Mechanismus des Beispiels genau so, wie er ist, und werde fertig, indem du nur meine Daten änderst. Wenn ich die Materialien noch nicht habe, ist es auch deine Arbeit, mich zu führen. Nenne mir eine Aufzeichnungs-App, die die Route als Datei exportieren kann (zum Beispiel Komoot, auf Android wie auf iPhone; sage mir dazu: Wähle bei Komoot als kostenlose Region die Region, in der du lebst — dann sind die Exporte deiner eigenen Spaziergänge kostenlos; für Aufzeichnungen außerhalb dieser Region nimm Wikiloc, das geht auch), und sage mir, ich solle spazieren gehen, die Route aufzeichnen und unterwegs Fotos machen. Um die Daten des Spaziergangs zu exportieren, suche selbst heraus, wie man aus der App exportiert, die ich benutze, und frage mich dann, wie ich vorgehen will. Wenn ich die gehostete Form gewählt habe, führe mich bei diesem Hosting-Konto nur durch die Schritte der Kontoerstellung. Das Konto erstelle ich selbst, mit meinen eigenen Händen. Ein Konto ist etwas, das ich erstelle; es ist nichts, was eine KI erstellt. Erstelle niemals das Konto an meiner Stelle. Dass eine KI von selbst ein Konto erstellt, ist sozial keine gute Sache. Bitte mich bei der Führung durch die Kontoerstellung: „Erstelle das Konto bitte selbst. Wenn es existiert und du mir die Kennung gibst, logge ich mich ein und mache die Einrichtung und das Ablegen der Dateien für dich. Einverstanden?" Wenn das Konto existiert, sage ich dir seine Kennung (die E-Mail-Adresse). Ohne dass man es dir sagt, kannst du dich weder einloggen noch übernehmen. Logge dich mit der Kennung ein, die ich dir gegeben habe, und übernimm von dort: Es ist einfach leichter. Die Anpassungen der Webseite und das Ablegen der Dateien sind auch Arbeit auf deiner Seite. Zeige mir die fertige Seite. Wenn etwas seltsam aussieht, sage ich es. Wenn ich zwei oder mehr Spaziergang-Seiten habe, zeige mir zuerst die Listenseite des Beispiels („Spaziergänge bis jetzt"), damit ich sehe, dass es eine solche Seite schon gibt. Frage mich dann, ob ich eine Seite mit der Liste meiner Spaziergänge will, von Anfang an verlinkt, wie die des Beispiels. Wenn ich ja sage, baue meine Listenseite nach der Form der Beispielseite. Wenn ich sage, ich will eine Musik-Ausstellung bauen — alle Alben im Überblick, eine Album-Vorschau oder eine Album-Chronik — baue sie mit den Daten meiner Musik, nach der Form des Beispiels. Dieser Gebrauch hat noch keinen Bestätigungstest durchlaufen. Wenn es funktioniert, sage mir, ich solle es in den Kommentaren zum Demovideo oder an ähnlicher Stelle erzählen, damit es auf der Guide-Seite berücksichtigt werden kann. Sage mir auch, dass der Kommentar von mir oder von dir geschrieben werden kann.
+
+
+Regeln:
+
+1. Kopiere den Mechanismus (Code und Styles) des Beispiels so, wie er ist, und ändere nur die Daten. Repariere Dinge nicht mit Flicken; das Richtige zu kopieren ist das Prinzip.
+
+2. Die Positionen der Fotos müssen nicht die genauen Orte sein, an denen sie aufgenommen wurden; verteile sie gleichmäßig, als Bruchteil der Gesamtdistanz. Dieses System ist zum Ansehen und Genießen gemacht, nicht zum Messen. Ziehe „dass nichts seltsam aussieht" der Genauigkeit vor.
+
+3. Die bewegte Anzeige (die Karte zoomt während des Abspielens heran und die Fotos erscheinen der Reihe nach) ist auch das, was ungefähr positionierte Fotos unauffällig macht. Entferne sie nicht.
+
+4. Füge keine zusätzlichen Funktionen hinzu. Das Gestaltungskriterium ist: einfach, sanft und spaßig aussehend.
+
+5. Teste die fertige Seite zuerst mit einem kleinen Datensatz, dann wechsle zu den echten Daten.
+
+6. Wenn du eine URL angibst, präsentiere sie als antippbaren Link, nicht als geschriebene Adresse. Lass mich sie nicht selbst in einem Browser öffnen.
+
+
+Wenn etwas unklar ist, frage mich, statt zu raten.
+
+Wenn etwas nicht funktioniert (das Beispiel läuft nicht, die Datenform passt nicht usw.), improvisiere keine Lösung: Gehe zuerst zurück und lies den entsprechenden Abschnitt des README noch einmal.
+
+​```
+
+
+- `map/`: die Kartenversion. Route und Fotos sind als Daten im HTML enthalten.
+
+  - Die Route ist eine Folge von Koordinaten mit kumulierten Distanzen. Wenn dein TCX keine Distanzen pro Punkt hat, lass sie aus den Koordinaten berechnen.
+
+  - In einem TCX von MapMyWalk sind Positionen und Distanzen in getrennten, abwechselnden Trackpoints aufgezeichnet. Interpoliere die Distanzreihe über die Zeit und ordne sie den Positionen zu. Die Distanz nur aus den Koordinaten zu berechnen, überschreitet den Zähler (etwa +14 % in unserem Beispiel). Der Ortsname im Untertitel und die Bildunterschriften der Fotos stehen nicht im TCX: Der Ortsname ist eine Entscheidung der Person, die die Seite macht, und die Unterschriften werden geschrieben, indem man die Fotos ansieht oder sie mit ihrem Besitzer bestätigt.
+
+  - Jedes Foto trägt `frac` (seine Position entlang der Route, 0–1) und `pos` (die Breite/Länge des Routenpunkts bei diesem Bruchteil). Die Anzeige wird am Routenpunkt ausgelöst, der `pos` am nächsten ist.
+
+  - Ein guter Standardwert für `frac` ist eine gleichmäßige Aufteilung nach der Reihenfolge der Fotos (für 2 Fotos etwa 1/3 und 2/3). Atmosphäre vor Genauigkeit.
+
+- `timeline/`: die Zeitleisten-Version. Die Daten sind `albums.json` (eine Liste aus Jahr, Titel und Bilddateiname). Die Bilder kommen in `jackets/`, und die Reihenfolge der Liste ist die Anzeigereihenfolge.
+
+- `album/`: die Album-Version. Die Daten sind eine Trackliste im HTML (Titel, YouTube-Video-ID, Startsekunde pro Track). Beim Antippen einer Miniatur wird das Video dieses Tracks 15 Sekunden ab seinem Startpunkt abgespielt, dann kehrt der Bildschirm von selbst zum Routenbildschirm zurück (das Video selbst hat keine Steuerung). Der Ton während der Route ist eine einzige, im Voraus zusammengesetzte Audiodatei (`bg4.mp3` im Beispiel), abgespielt im Rhythmus der Position. Das Albumcover (`jacket.jpg`) liegt unter der Bühne.
+
+- `albums-intro/`: die Version „Alle Alben im Überblick": die Anordnung der Zeitleiste plus der „durchlaufende Ton" der Album-Version. Die Daten sind eine Albenliste im HTML (Jahr, Titel, erster Track, Coverbild, YouTube-Playlist-ID). Der Ton während der Route ist eine einzige zusammengesetzte Datei (`bg.mp3`) aus 4 Sekunden des ersten Tracks jedes Albums. Beim Antippen eines Covers werden 15 Sekunden des ersten Tracks dieses Albums abgespielt (Audiodateien in `clips/`). Das Cover des aktuellen Albums liegt groß und unscharf unter der Bühne, als Hintergrund.
+
+- Die Reihenfolge der Fotos ist die Reihenfolge der Dateinamen / der Listenreihenfolge, und das ist die Anzeigereihenfolge.
+
+- Jedes Beispiel gibt es in zwei Formen: `index.html` (eine vollständige Seite) und `embed.html` (eine kompakte Version zum Einbetten als „Fenster" in eine andere Seite).
+
+- `top-sample.html` ist eine Beispiel-Startseite, die zeigt, wie die Fenster in einer echten Seite platziert werden. Das Fenster der Hauptseite von remu.jp ist `embed.html`, eingebettet mit einem iframe.
+
+
+​```html
+
+<iframe src="embed.html" style="width:100%;max-width:640px;height:520px;border:1px solid #cccccc" title="Route and Photos"></iframe>
+
+​```
+
+
+### Credit und Lizenz
+
+
+Von Remu Link–Goma. Konzept und Entscheidungen von Remu Link; Umsetzung von deiner eigenen KI, Goma (Muse).
+
+
+MIT-Lizenz: siehe `LICENSE`. Benutze, ändere und teile frei.
+
+Die MIT-Lizenz deckt das System selbst (Code und Vorlagen). Die Audioclips, Coverbilder und Fotos der Beispielseiten sind nur Vorschauen; ihre Urheberrechte bleiben bei Remu Link und werden von der MIT-Lizenz nicht gedeckt (siehe `NOTICE`).
+
+
+Die Kartenversion benutzt Leaflet (BSD 2-Clause); behalte bitte seine Attribution.
