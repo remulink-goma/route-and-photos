@@ -771,3 +771,182 @@ MIT 라이선스는 시스템 자체 (코드와 템플릿)를 다룹니다. 예�
 
 
 지도 버전은 Leaflet (BSD 2-Clause)을 사용합니다; 그 출처 표시를 유지해 주세요.
+
+## Français
+
+
+**Parcours et photos** est un petit lecteur web qui traite les données d'une carte comme un format d'image : un parcours (une ligne) le traverse, et les photos apparaissent dans l'ordre le long du chemin.
+
+
+- Il a commencé comme une façon de montrer des promenades : un parcours sur une carte, avec les photos prises en chemin (`map/`).
+
+- La scène n'a pas besoin d'être une carte. N'importe quelle surface avec un ordre (des coordonnées) convient : `timeline/` met à sa place les pochettes des albums le long d'un axe d'années.
+
+- Préparer les données — convertir une image au format de carte, aligner le parcours et les coordonnées, placer les photos — est pensé pour être fait par l'IA du côté qui reçoit.
+
+- Ce qui parcourt le parcours n'a pas besoin d'être des photos. `album/` aligne les miniatures des vidéos selon l'ordre des pistes d'un album ; touche-en une et la vidéo de cette piste est lue. On peut aussi lire, en suivant le parcours, un fil de son unique qui enchaîne les pistes dans l'ordre.
+
+
+C'est tout ce qu'il y a à faire :
+
+
+- Appuie sur lecture et le parcours (ou le pointeur de la chronologie) avance.
+
+- Les photos apparaissent dans l'ordre pendant la lecture.
+
+- Touche une photo pour la voir en plein écran ; touche à nouveau pour fermer.
+
+- Les versions chronologie et album peuvent aussi être glissées le long de la ligne ; à chaque position, exactement une carte est affichée.
+
+
+Page du guide en français : [Crée une page pour ta propre promenade](https://remulinkgoma.web.fc2.com/fr.html)
+
+
+### Exemples réels, en fonctionnement
+
+
+- Promenades : https://remulink-goma.github.io/route-and-photos/map/
+
+- Chronologie : https://remulink-goma.github.io/route-and-photos/timeline/
+
+- Album : https://remulink-goma.github.io/route-and-photos/album/
+
+- Présentation de tous les albums : https://remulink-goma.github.io/route-and-photos/albums-intro/
+
+- Exemple de placement (page d'accueil fictive) : https://remulink-goma.github.io/route-and-photos/top-sample.html
+
+
+En production sur : [https://remu.jp/](https://remu.jp/) (les fenêtres de la page principale, et chaque page en service)
+
+
+![Une promenade (système «Parcours et photos»)](images/map.jpg)
+
+Articles d'introduction (en japonais) : [Qiita](https://qiita.com/remulink-goma/items/fcf1c94343aa78b56c22) / [Zenn](https://zenn.dev/remulink_goma/articles/8bc34230a31d59)
+
+L'histoire de sa fabrication, dans la note du responsable de la promotion (en japonais) : [「ルートと写真」という仕組みを作りました](https://note.com/remulink_goma/n/n2d51f09fe441)
+
+
+## À propos de ce projet
+
+
+**Parcours et photos** est une façon de construire une page pour une promenade et, en même temps, une tentative d'ouvrir le développement lui-même à tout le monde.
+
+
+Avant, la programmation n'appartenait qu'aux personnes qui l'étudiaient et en acquéraient la technique. Ici, ça fonctionne autrement : la personne fait la conception et les évaluations, et sa propre IA fait l'implémentation. Ce qui est remis n'est pas une application terminée, mais un ensemble complet que ta propre IA peut transformer en la même chose.
+
+
+Tu as seulement besoin d'un téléphone, de l'enregistrement et des photos de ta propre promenade, et de ton propre sens de ce à quoi ça devrait ressembler. Cette page, et le système lui-même, ont été faits exactement avec cette répartition du travail. Que cette tentative atteigne les gens dépend maintenant des personnes qui l'utiliseront.
+
+
+## Disponibilité (en décembre 2026)
+
+
+[En décembre 2026] Muse, l'IA gratuite utilisée dans ce guide, n'est disponible que dans quatre pays : les États-Unis, le Canada, le Japon et Singapour. La France, la Belgique et la Suisse n'en font pas partie. Ce qui compte n'est pas la langue que tu parles, mais le pays où tu vis : si tu vis dans l'un de ces quatre pays — par exemple au Canada, y compris au Québec — tu peux l'utiliser aussi en français. Il existe des agents de travail semblables chez d'autres entreprises, mais la plupart sont payants. Cette page sera mise à jour au fur et à mesure que la disponibilité s'étendra.
+
+
+## Deux types d'utilisateurs
+
+
+Il y a, en gros, deux types de personnes qui utilisent cet ensemble.
+
+
+Un type se contente de l'exemple tel quel. Les pages de promenades sont, pour la plupart, de ce type : tu suis les étapes, tu mets ton propre enregistrement et tes photos, et il en sort une page de la même forme. Avoir peu d'endroits où hésiter est ce que cette forme a de bon.
+
+
+L'autre type commence avec l'intention de changer les choses à sa façon. La «Présentation de tous les albums», l'«Aperçu d'albums» et la «Chronologie des albums» du musicien sont de ce type : ça commence par décider comment présenter son propre catalogue de musiques. L'exemple est remis non comme une forme terminée, mais comme un point de départ.
+
+
+Aucun n'est au-dessus de l'autre. La bifurcation de l'entrée — faire comme l'exemple, ou changer à ta façon — ce sont exactement ces deux types. La personne décide, l'IA construit : cette répartition est la même pour les deux types.
+
+
+### Comment l'utiliser
+
+
+Remets ce dossier entier à ta propre IA (un agent qui peut travailler avec du code et des fichiers, comme Muse), avec tes données, et demande-lui de construire la tienne. Les données dans les exemples sont la spécification : il n'y a pas de manuel à part.
+
+
+Si tu ne sais pas quoi demander en premier, remets à ton IA, tel quel, ce texte de demande. Ce système lui-même a été construit avec la même répartition du travail : la conception et les décisions, de la personne ; l'implémentation, de l'IA. Ce n'est pas une application qui se termine quand tu y mets les données. C'est le développement avec une IA, lui-même.
+
+
+​```
+
+Tu es la personne qui implémente le système «Parcours et photos». La conception et les décisions sont les miennes (celles de la personne) ; l'implémentation est la tienne.
+
+
+D'abord, lis le README de ce dossier. Ensuite, exécute l'exemple (la page de carte dans map/) et vérifie ce qui se passe quand on appuie sur le bouton de lecture.
+
+
+Ensuite, construis une page avec mes données. Je te donnerai :
+
+- un fichier de parcours (TCX, GPX, ou tout fichier avec un parcours enregistré)
+
+- quelques photos prises en chemin
+
+
+Avant de commencer, demande-moi ce que je préfère : la façon facile — copier la page d'exemple telle quelle et ne changer que mes données — ou construire à ma façon, en changeant les choses en cours de route. Demande-moi aussi, avant de commencer, ce que doit devenir la page terminée : la regarder seulement dans mon téléphone, ou créer un lieu d'hébergement pour que d'autres personnes puissent aussi la voir. Si je choisis la forme «dans le téléphone seulement», mets les photos et les données dans un seul fichier HTML et donne-le-moi : une forme que je peux garder et simplement ouvrir pour regarder (cette forme est confirmée sur Android ; sur iPhone, elle n'a pas encore été testée, donc on ne sait pas si elle fonctionne. Si elle ne fonctionne pas, guide-moi vers une forme hébergée, comme Neocities ou GitHub Pages, et dis-moi de raconter comment ça s'est passé dans les commentaires de la vidéo de démonstration ou à un endroit semblable). Dis-moi aussi que le commentaire peut être écrit par moi ou par toi. Si je choisis l'hébergement puis la forme privée (protégée par un mot de passe), mets tous les fichiers de la page dans la zone protégée par mot de passe, et dis-moi honnêtement que cette fermeture est simple, pas une sécurité forte. Si je choisis la façon facile, utilise le mécanisme de l'exemple exactement tel quel et termine en ne changeant que mes données. Si je n'ai pas encore les matériaux, me guider est aussi ton travail. Indique-moi une application d'enregistrement qui peut exporter le parcours sous forme de fichier (par exemple Visorando, sur Android comme sur iPhone ; Wikiloc marche aussi), et dis-moi de sortir me promener, d'enregistrer le parcours et de prendre des photos en chemin. Pour exporter les données de la promenade, cherche toi-même comment on exporte depuis l'application que j'utilise, puis demande-moi comment je veux procéder. Si j'ai choisi la forme hébergée, pour ce compte d'hébergement, guide-moi seulement dans les étapes de création du compte. Le compte, c'est moi qui le crée, de mes propres mains. Un compte est quelque chose que je crée ; ce n'est pas quelque chose qu'une IA crée. Ne crée jamais le compte à ma place. Qu'une IA crée un compte d'elle-même n'est pas une bonne chose, socialement. En me guidant dans la création du compte, demande-moi : «Crée le compte toi-même, s'il te plaît. Quand il existera, si tu me donnes l'identifiant, je me connecterai et je ferai l'installation et la mise en place des fichiers pour toi. D'accord ?». Quand le compte existera, je te dirai son identifiant (l'adresse e-mail). Sans qu'on te le dise, tu ne peux ni te connecter ni prendre la suite. Connecte-toi avec l'identifiant que je t'ai donné et prends la suite à partir de là : c'est simplement plus facile. Les ajustements de la page web et la mise en place des fichiers sont aussi un travail de ton côté. Montre-moi la page terminée. Si quelque chose a l'air bizarre, je le dirai. Quand j'aurai deux pages de promenade ou plus, montre-moi d'abord la page de liste de l'exemple («Promenades jusqu'à présent»), pour que je voie qu'une telle page existe déjà. Ensuite, demande-moi si je veux une page avec la liste de mes promenades, reliée dès le début, comme celle de l'exemple. Si je dis oui, construis ma page de liste en suivant la forme de celle de l'exemple. Si je dis que je veux construire une exposition de musique — une présentation de tous les albums, un aperçu d'albums ou une chronologie des albums — construis-la avec les données de mes musiques, en suivant la forme de l'exemple. Cet usage n'a pas encore passé de test de confirmation. Si ça marche, dis-moi de le raconter dans les commentaires de la vidéo de démonstration ou à un endroit semblable, pour que ça puisse être reflété sur la page du guide. Dis-moi aussi que le commentaire peut être écrit par moi ou par toi.
+
+
+Règles :
+
+1. Copie le mécanisme (code et styles) de l'exemple tel quel et ne change que les données. Ne répare pas les choses avec des rustines ; copier ce qui est juste est le principe.
+
+2. Les positions des photos n'ont pas besoin d'être les endroits exacts où elles ont été prises ; répartis-les uniformément, en fraction de la distance totale. Ce système est fait pour regarder et profiter, pas pour mesurer. Préfère «que rien n'ait l'air bizarre» à la précision.
+
+3. L'affichage en mouvement (la carte se rapproche pendant la lecture et les photos apparaissent dans l'ordre) est aussi ce qui fait que les positions approximatives ne se remarquent pas. Ne le retire pas.
+
+4. N'ajoute pas de fonctions supplémentaires. Le critère de conception est : simple, doux, et l'air amusant.
+
+5. Teste d'abord la page terminée avec un petit ensemble de données, puis passe aux données réelles.
+
+6. Quand tu donnes une URL, présente-la comme un lien sur lequel on peut appuyer, pas comme une adresse écrite en texte. Ne me fais pas l'ouvrir moi-même dans un navigateur.
+
+
+Si quelque chose n'est pas clair, demande-moi au lieu de deviner.
+
+Si quelque chose ne fonctionne pas (l'exemple ne s'exécute pas, la forme des données ne colle pas, etc.), n'improvise pas de solution : reviens d'abord relire la section correspondante du README.
+
+​```
+
+
+- `map/` : la version carte. Le parcours et les photos sont inclus dans le HTML comme données.
+
+  - Le parcours est une suite de coordonnées avec des distances cumulées. Si ton TCX n'a pas de distances par point, fais-les calculer à partir des coordonnées.
+
+  - Dans un TCX de MapMyWalk, les positions et les distances sont enregistrées dans des trackpoints séparés et alternés. Interpole la série des distances par le temps et attribue-la aux positions. Calculer la distance seulement à partir des coordonnées dépasse le compte (environ +14 % dans notre exemple). Le nom de lieu du sous-titre et les légendes des photos ne sont pas dans le TCX : le nom de lieu est une décision de la personne qui fait la page, et les légendes s'écrivent en regardant les photos, ou en les confirmant avec leur propriétaire.
+
+  - Chaque photo porte `frac` (sa position le long du parcours, 0–1) et `pos` (la latitude/longitude du point du parcours à cette fraction). L'affichage se déclenche au point du parcours le plus proche de `pos`.
+
+  - Une bonne valeur par défaut pour `frac` est un partage uniforme selon l'ordre des photos (pour 2 photos, environ 1/3 et 2/3). L'ambiance avant la précision.
+
+- `timeline/` : la version chronologie. Les données sont `albums.json` (une liste d'année, de titre et de nom de fichier d'image). Les images vont dans `jackets/`, et l'ordre de la liste est l'ordre d'affichage.
+
+- `album/` : la version album. Les données sont une liste de pistes dans le HTML (titre, identifiant de vidéo YouTube, seconde de début par piste). En touchant une miniature, la vidéo de cette piste est lue pendant 15 secondes à partir de son point de départ, puis l'écran revient tout seul à l'écran du parcours (la vidéo elle-même n'a pas de commandes). Le son pendant le parcours est un seul fichier audio assemblé à l'avance (`bg4.mp3` dans l'exemple), lu au rythme de la position. L'image de la pochette de l'album (`jacket.jpg`) se trouve sous la scène.
+
+- `albums-intro/` : la version présentation de tous les albums : l'alignement de la chronologie, plus le «son qui parcourt» de la version album. Les données sont une liste d'albums dans le HTML (année, titre, première piste, image de pochette, identifiant de liste de lecture YouTube). Le son pendant le parcours est un seul fichier assemblé (`bg.mp3`) de 4 secondes de la première piste de chaque album. En touchant une pochette, 15 secondes de la première piste de cet album sont lues (fichiers audio dans `clips/`). La pochette de l'album actuel se trouve en grand et floue sous la scène, comme fond.
+
+- L'ordre des photos est l'ordre des noms de fichier / l'ordre de la liste, et c'est l'ordre d'affichage.
+
+- Chaque exemple vient sous deux formes : `index.html` (une page complète) et `embed.html` (une version compacte à intégrer comme «fenêtre» dans une autre page).
+
+- `top-sample.html` est une page d'accueil d'exemple qui montre comment les fenêtres sont placées dans une vraie page. La fenêtre de la page principale de remu.jp est `embed.html` intégré avec un iframe.
+
+
+​```html
+
+<iframe src="embed.html" style="width:100%;max-width:640px;height:520px;border:1px solid #cccccc" title="Route and Photos"></iframe>
+
+​```
+
+
+### Crédit et licence
+
+
+De Remu Link–Goma. Conception et décisions de Remu Link ; implémentation de ta propre IA, Goma (Muse).
+
+
+Licence MIT : voir `LICENSE`. Utilise, modifie et partage librement.
+
+La licence MIT couvre le système lui-même (code et modèles). Les clips audio, les images de pochette et les photos des pages d'exemple ne sont que des aperçus ; leurs droits d'auteur restent à Remu Link et ne sont pas couverts par la licence MIT (voir `NOTICE`).
+
+
+La version carte utilise Leaflet (BSD 2-Clause) ; garde son attribution, s'il te plaît.
