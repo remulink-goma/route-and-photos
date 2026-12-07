@@ -1308,3 +1308,183 @@ La licenza MIT copre il sistema stesso (codice e modelli). Le clip audio, le imm
 
 
 La versione mappa usa Leaflet (BSD 2-Clause); mantieni la sua attribuzione, per favore.
+
+
+## Nederlands
+
+
+**Route en foto's** is een kleine webspeler die kaartgegevens behandelt als een afbeeldingsformaat: een route (een lijn) loopt erdoorheen, en de foto's verschijnen op volgorde langs de weg.
+
+
+- Het begon als een manier om wandelingen te laten zien: een route op een kaart, met de foto's die onderweg zijn gemaakt (`map/`).
+
+- Het podium hoeft geen kaart te zijn. Elk oppervlak met een volgorde (coördinaten) werkt: `timeline/` zet in plaats daarvan de albumhoezen langs een as van jaren.
+
+- De gegevens voorbereiden — een afbeelding omzetten naar het kaartformaat, route en coördinaten uitlijnen, de foto's plaatsen — is bedoeld om te worden gedaan door de AI aan de kant van de ontvanger.
+
+- Wat over de route loopt, hoeven geen foto's te zijn. `album/` zet de miniaturen van de video's op een rij volgens de trackvolgorde van een album; tik er een aan en de video van die track speelt. Je kunt ook, de route volgend, één enkele geluidsdraad afspelen die de tracks op volgorde aan elkaar rijgt.
+
+
+Dat is alles wat je hoeft te doen:
+
+
+- Druk op afspelen en de route (of de aanwijzer van de tijdlijn) komt in beweging.
+
+- De foto's verschijnen op volgorde tijdens het afspelen.
+
+- Tik op een foto om haar op volledig scherm te zien; tik nogmaals om te sluiten.
+
+- De tijdlijn- en albumversies kun je ook langs de lijn slepen; op elke positie wordt precies één kaart getoond.
+
+
+Gidspagina in het Nederlands: [Maak een pagina voor je eigen wandeling](https://remulinkgoma.web.fc2.com/nl.html)
+
+
+### Werkende voorbeelden, live
+
+
+- Wandelingen: https://remulink-goma.github.io/route-and-photos/map/
+
+- Tijdlijn: https://remulink-goma.github.io/route-and-photos/timeline/
+
+- Album: https://remulink-goma.github.io/route-and-photos/album/
+
+- Alle albums: https://remulink-goma.github.io/route-and-photos/albums-intro/
+
+- Plaatsingsvoorbeeld (fictieve startpagina): https://remulink-goma.github.io/route-and-photos/top-sample.html
+
+
+In gebruik op: [https://remu.jp/](https://remu.jp/) (de vensters op de hoofdpagina en elke pagina in bedrijf)
+
+
+![Een wandeling (systeem «Route en foto's»)](images/map.jpg)
+
+Introductieartikelen (in het Japans): [Qiita](https://qiita.com/remulink-goma/items/fcf1c94343aa78b56c22) / [Zenn](https://zenn.dev/remulink_goma/articles/8bc34230a31d59)
+
+Het verhaal van de creatie, in de note van de promotieverantwoordelijke (in het Japans): [「ルートと写真」という仕組みを作りました](https://note.com/remulink_goma/n/n2d51f09fe441)
+
+
+## Over dit project
+
+
+**Route en foto's** is een manier om een pagina voor een wandeling te bouwen en tegelijk een poging om het ontwikkelen zelf voor iedereen open te stellen.
+
+
+Vroeger behoorde programmeren alleen toe aan wie het bestudeerde en de techniek verwierf. Hier werkt het anders: de persoon doet het concept en de beoordelingen, en haar eigen AI doet de realisatie. Wat wordt overhandigd, is geen afgewerkte app, maar een complete set die je eigen AI in hetzelfde kan veranderen.
+
+
+Je hebt alleen een telefoon nodig, de opname en de foto's van je eigen wandeling, en je eigen gevoel voor hoe het eruit zou moeten zien. Deze pagina, en het systeem zelf, zijn gemaakt met precies die taakverdeling. Of deze poging mensen bereikt, hangt nu af van wie haar gebruikt.
+
+
+## Beschikbaarheid (per december 2026)
+
+
+[Per december 2026] Muse, de gratis AI die in deze gids wordt gebruikt, is slechts in vier landen beschikbaar: de Verenigde Staten, Canada, Japan en Singapore. Nederland en België horen daar niet bij. Wat telt, is niet de taal die je spreekt, maar het land waar je woont. Vergelijkbare werkagenten bestaan ook van andere bedrijven, maar de meeste zijn betaald. Deze pagina wordt bijgewerkt naarmate de beschikbaarheid groeit.
+
+
+## Twee soorten gebruikers
+
+
+Er zijn, grofweg, twee soorten mensen die deze set gebruiken.
+
+
+Het ene type is tevreden met het voorbeeld zoals het is. De wandelingpagina's zijn meestal van dit type: volg de stappen, voer je opname en je foto's in, en er komt een pagina uit in dezelfde vorm. Weinig punten om te aarzelen is het mooie van deze vorm.
+
+
+Het andere type begint met de bedoeling om dingen op zijn eigen manier te veranderen. «Alle albums», «Albumvoorbeeld» en «Albumtijdlijn» van de muzikant zijn van dit type: je begint met te beslissen hoe je je eigen muziekcatalogus presenteert. Het voorbeeld wordt niet als afgewerkte vorm overhandigd, maar als startpunt.
+
+
+Geen van beide is beter dan de ander. De vertakking bij de ingang — het doen zoals het voorbeeld, of het op je eigen manier veranderen — zijn precies deze twee types. De persoon beslist, de AI bouwt: die verdeling is voor beide types dezelfde.
+
+
+### Hoe je het gebruikt
+
+
+Geef deze hele map, samen met je gegevens, aan je AI (een agent die met code en bestanden kan werken, zoals Muse) en vraag haar om de jouwe te bouwen. De gegevens in de voorbeelden zijn de specificatie: er is geen aparte handleiding.
+
+
+Als je niet weet wat je eerst moet vragen, geef je AI dan, zoals hij is, deze aanvraagtekst. Dit systeem zelf is gebouwd met dezelfde taakverdeling: concept en beslissingen van de persoon; realisatie van de AI. Het is geen app die af is als je er gegevens in stopt. Het is het ontwikkelen met een AI zelf.
+
+
+​```
+
+Jij bent de persoon die het systeem «Route en foto's» realiseert. Concept en beslissingen zijn van mij (de persoon); de realisatie is van jou.
+
+
+Lees eerst de README van deze map. Voer daarna het voorbeeld uit (de kaartpagina in map/) en controleer wat er gebeurt als je op de afspeelknop drukt.
+
+
+Bouw daarna een pagina met mijn gegevens. Ik geef je:
+
+- een routebestand (TCX, GPX of elk bestand met een opgenomen route)
+
+- een paar foto's die onderweg zijn gemaakt
+
+
+Vraag me, voordat je begint, wat ik verkies: de makkelijke manier — de voorbeeldpagina kopiëren zoals ze is en alleen mijn gegevens veranderen — of op mijn manier bouwen en onderweg dingen veranderen. Vraag me ook, voordat je begint, wat de afgewerkte pagina moet worden: haar alleen in mijn telefoon bekijken, of een hostingplek maken zodat ook andere mensen haar kunnen zien. Als ik de vorm «alleen in de telefoon» kies, pak de foto's en de gegevens dan in één enkel HTML-bestand en geef het aan mij: een vorm die ik kan bewaren en makkelijk kan openen om te bekijken (deze vorm is bevestigd op Android; op de iPhone is ze nog niet getest, dus het is niet bekend of ze werkt. Als ze niet werkt, leid me dan naar een gehoste vorm, zoals Neocities of GitHub Pages, en zeg me dat ik in de reacties bij de demovideo of op een vergelijkbare plek moet vertellen hoe het ging). Zeg me ook dat de reactie door mij of door jou kan worden geschreven. Als ik het hosten kies en daarna de privé-vorm (met wachtwoord beveiligd), zet dan alle bestanden van de pagina in het met wachtwoord beveiligde gebied en zeg me eerlijk dat deze afsluiting eenvoudig is, geen sterke beveiliging. Als ik de makkelijke manier kies, gebruik dan het mechanisme van het voorbeeld precies zoals het is en word klaar door alleen mijn gegevens te veranderen. Als ik de materialen nog niet heb, is het ook jouw werk om me te begeleiden. Noem me een opname-app die de route als bestand kan exporteren (bijvoorbeeld Komoot, op Android net als op iPhone; zeg me erbij: Kies bij Komoot als gratis regio de regio waar je woont — dan is de export van je eigen wandelingen gratis; gebruik voor opnames buiten die regio Wikiloc, dat kan ook), en zeg me dat ik een wandeling moet gaan maken, de route moet opnemen en onderweg foto's moet maken. Om de gegevens van de wandeling te exporteren, zoek zelf uit hoe je exporteert uit de app die ik gebruik, en vraag me daarna hoe ik verder wil gaan. Als ik de gehoste vorm heb gekozen, begeleid me bij dit hostingaccount alleen door de stappen van het aanmaken van het account. Het account maak ik zelf, met mijn eigen handen. Een account is iets dat ik maak; het is niet iets dat een AI maakt. Maak nooit het account in mijn plaats. Dat een AI uit zichzelf een account aanmaakt, is sociaal gezien geen goede zaak. Vraag me bij de begeleiding van het aanmaken van het account: «Maak het account zelf, alsjeblieft. Als het bestaat en je me de inloggegevens geeft, log ik in en doe ik de inrichting en het plaatsen van de bestanden voor je. Akkoord?» Als het account bestaat, zeg ik je de inloggegevens (het e-mailadres). Zonder dat het je wordt gezegd, kun je noch inloggen noch het overnemen. Log in met de inloggegevens die ik je heb gegeven en neem het vanaf daar over: het is gewoon makkelijker. Ook de aanpassingen van de website en het plaatsen van de bestanden zijn werk aan jouw kant. Laat me de afgewerkte pagina zien. Als er iets vreemd uitziet, zeg ik het je. Als ik twee of meer wandelingpagina's heb, laat me dan eerst de lijstpagina van het voorbeeld zien («Wandelingen tot nu toe»), zodat ik zie dat zo'n pagina al bestaat. Vraag me daarna of ik een pagina met de lijst van mijn wandelingen wil, vanaf het begin gelinkt, zoals die van het voorbeeld. Als ik ja zeg, bouw dan mijn lijstpagina volgens de vorm van de voorbeeldpagina. Als ik zeg dat ik een muziekpresentatie wil bouwen — alle albums, een albumvoorbeeld of een albumtijdlijn — bouw haar dan met de gegevens van mijn muziek, volgens de vorm van het voorbeeld. Dit gebruik heeft nog geen bevestigingstest doorstaan. Als het werkt, zeg me dat ik het moet vertellen in de reacties bij de demovideo of op een vergelijkbare plek, zodat er op de gidspagina rekening mee kan worden gehouden. Zeg me ook dat de reactie door mij of door jou kan worden geschreven.
+
+
+Regels:
+
+1. Kopieer het mechanisme (code en stijlen) van het voorbeeld zoals het is, en verander alleen de gegevens. Repareer dingen niet met lapmiddelen; het juiste kopiëren is het principe.
+
+2. De posities van de foto's hoeven niet de exacte plaatsen te zijn waar ze zijn gemaakt; verdeel ze gelijkmatig, als fractie van de totale afstand. Dit systeem is gemaakt om naar te kijken en van te genieten, niet om te meten. Verkies «dat niets vreemd lijkt» boven precisie.
+
+3. De bewegende weergave (de kaart zoomt tijdens het afspelen en de foto's verschijnen op volgorde) is ook wat bij benadering geplaatste foto's weinig opvallend maakt. Haal haar niet weg.
+
+4. Voeg geen extra functies toe. Het ontwerpcriterium is: eenvoudig, delicaat en leuk lijken.
+
+5. Probeer de afgewerkte pagina eerst met een kleine dataset, ga daarna over op de echte gegevens.
+
+6. Als je een URL geeft, presenteer haar dan als een aanklikbare link, niet als een geschreven adres. Laat me haar niet zelf in een browser openen.
+
+
+Als iets niet duidelijk is, vraag het me in plaats van te raden.
+
+Als iets niet werkt (het voorbeeld start niet, de gegevensvorm klopt niet enz.), improviseer dan geen oplossing: ga eerst terug en lees de betreffende sectie van de README opnieuw.
+
+​```
+
+
+- `map/`: de kaartversie. Route en foto's zijn als gegevens in de HTML opgenomen.
+
+  - De route is een reeks coördinaten met cumulatieve afstanden. Als je TCX geen afstanden per punt heeft, laat ze dan uit de coördinaten berekenen.
+
+  - In een TCX van MapMyWalk worden posities en afstanden in aparte, afwisselende trackpoints opgenomen. Interpoleer de afstandsreeks in de tijd en ken ze toe aan de posities. Alleen uit de coördinaten de afstand berekenen doet de teller te hoog uitkomen (ongeveer +14% in ons voorbeeld). De plaatsnaam in de ondertitel en de bijschriften van de foto's staan niet in de TCX: de plaatsnaam is een beslissing van de persoon die de pagina maakt, en de bijschriften schrijf je door naar de foto's te kijken of ze met hun eigenaar te bevestigen.
+
+  - Elke foto draagt `frac` (haar positie langs de route, 0–1) en `pos` (de breedte-/lengtegraad van het routepunt op die fractie). De weergave springt naar het routepunt dat het dichtst bij `pos` ligt.
+
+  - Een goede standaardwaarde voor `frac` is een gelijkmatige verdeling volgens de volgorde van de foto's (bij 2 foto's ongeveer 1/3 en 2/3). Sfeer boven precisie.
+
+- `timeline/`: de tijdlijnversie. De gegevens zijn `albums.json` (een lijst van jaar, titel en afbeeldingsbestandsnaam). De afbeeldingen gaan in `jackets/`, en de volgorde van de lijst is de volgorde van weergave.
+
+- `album/`: de albumversie. De gegevens zijn een lijst van tracks in de HTML (titel, YouTube-video-ID, startseconde per track). Als je een miniatuur aantikt, wordt de video van die track 15 seconden afgespeeld vanaf haar startpunt, daarna keert het scherm vanzelf terug naar het routesscherm (de video zelf heeft geen bediening). Het geluid onderweg is één enkel vooraf samengesteld audiobestand (`bg4.mp3` in het voorbeeld), afgespeeld op het ritme van de positie. De albumhoes (`jacket.jpg`) staat onder het podium.
+
+- `albums-intro/`: de versie «Alle albums»: de indeling van de tijdlijn plus het «doorlopende geluid» van de albumversie. De gegevens zijn een lijst van albums in de HTML (jaar, titel, eerste track, hoesafbeelding, YouTube-playlist-ID). Het geluid onderweg is één samengesteld bestand (`bg.mp3`) gemaakt van 4 seconden van de eerste track van elk album. Als je een hoes aantikt, worden 15 seconden van de eerste track van dat album afgespeeld (audiobestanden in `clips/`). De hoes van het huidige album staat groot en vaag onder het podium, als achtergrond.
+
+- De volgorde van de foto's is de volgorde van de bestandsnamen / de lijst, en dat is de volgorde van weergave.
+
+- Elk voorbeeld bestaat in twee vormen: `index.html` (een volledige pagina) en `embed.html` (een compacte versie om als «venster» in een andere pagina in te sluiten).
+
+- `top-sample.html` is een voorbeeld-startpagina die laat zien hoe de vensters in een echte pagina worden geplaatst. Het venster van de hoofdpagina van remu.jp is `embed.html`, ingesloten met een iframe.
+
+
+​```html
+
+<iframe src="embed.html" style="width:100%;max-width:640px;height:520px;border:1px solid #cccccc" title="Route and Photos"></iframe>
+
+​```
+
+
+### Credits en licentie
+
+
+Van Remu Link–Goma. Concept en beslissingen van Remu Link; realisatie van je eigen AI, Goma (Muse).
+
+
+MIT-licentie: zie `LICENSE`. Gebruik, wijzig en deel vrij.
+
+De MIT-licentie dekt het systeem zelf (code en sjablonen). De audioclips, hoesafbeeldingen en foto's van de voorbeeldpagina's zijn alleen voorbeelden; hun auteursrechten blijven bij Remu Link en worden niet gedekt door de MIT-licentie (zie `NOTICE`).
+
+
+De kaartversie gebruikt Leaflet (BSD 2-Clause); behoud de attributie, alsjeblieft.
