@@ -285,3 +285,129 @@ The play-count recording mechanism (loading hit.gif) that was present in earlier
 
 ## Operational note
 If you replace a photo file while keeping the same file name, viewers' browsers may keep showing the old photo from their cache. When replacing photos, change the file names, or hard-reload the page (Ctrl+Shift+R) on the viewer side.
+
+## Español
+
+**Ruta y fotos** es un pequeño reproductor web que trata los datos de un mapa como un formato de imagen: una ruta (una línea) lo recorre, y las fotos aparecen en orden por el camino.
+
+- Comenzó como una forma de mostrar paseos: una ruta sobre un mapa, con las fotos hechas por el camino (`map/`).
+- El escenario no tiene por qué ser un mapa. Sirve cualquier superficie con un orden (coordenadas): `timeline/` coloca en su lugar las portadas de los álbumes a lo largo de un eje de años.
+- Preparar los datos — convertir una imagen al formato de mapa, alinear la ruta y las coordenadas, colocar las fotos — está pensado para que lo haga la IA del lado que lo recibe.
+- Lo que recorre la ruta no tienen por qué ser fotos. `album/` alinea las miniaturas de los vídeos según el orden de pistas de un álbum; toca una y se reproduce el vídeo de esa pista. También puede sonar, acompañando el recorrido, un hilo de sonido unido con las pistas en orden.
+
+Eso es todo lo que hay que hacer:
+
+- Pulsa reproducir y la ruta (o el puntero de la línea de tiempo) avanza.
+- Las fotos aparecen en orden durante la reproducción.
+- Toca una foto para verla a pantalla completa; toca otra vez para cerrarla.
+- Las versiones de línea de tiempo y de álbum también se pueden arrastrar a lo largo de la línea; en cada posición se muestra exactamente una tarjeta.
+
+Página guía en español: [Crea una página para tu propio paseo](https://remulinkgoma.web.fc2.com/es.html)
+
+### Ejemplos en vivo
+
+- Paseos: https://remulink-goma.github.io/route-and-photos/map/
+- Línea de tiempo: https://remulink-goma.github.io/route-and-photos/timeline/
+- Álbum: https://remulink-goma.github.io/route-and-photos/album/
+- Presentación de todos los álbumes: https://remulink-goma.github.io/route-and-photos/albums-intro/
+- Colocación de muestra (página superior de ejemplo): https://remulink-goma.github.io/route-and-photos/top-sample.html
+
+En producción en: [https://remu.jp/](https://remu.jp/) (ventanas en la página principal, y cada página en uso)
+
+![Un paseo (sistema «Ruta y fotos»)](images/map.jpg)
+Artículos introductorios (en japonés): [Qiita](https://qiita.com/remulink-goma/items/fcf1c94343aa78b56c22) / [Zenn](https://zenn.dev/remulink_goma/articles/8bc34230a31d59)
+Historia de cómo se hizo, en la nota de promoción (en japonés): [「ルートと写真」という仕組みを作りました](https://note.com/remulink_goma/n/n2d51f09fe441)
+
+## Sobre este proyecto
+
+**Ruta y fotos** es una forma de construir una página para un paseo y, al mismo
+tiempo, un intento de abrir el desarrollo en sí a todo el mundo.
+
+Antes, la programación pertenecía solo a las personas que la estudiaban y
+adquirían la habilidad. Aquí funciona de otra manera: la persona hace el diseño
+y las valoraciones, y su propia IA hace la implementación. Lo que se entrega no
+es una aplicación terminada, sino un conjunto completo que tu propia IA puede
+convertir en lo mismo.
+
+Solo necesitas un teléfono inteligente, el registro y las fotos de tu propio
+paseo, y tu propio sentido de cómo debería verse. Esta página, y el sistema en
+sí, se hicieron exactamente con esa división del trabajo. Que el intento llegue
+a la gente depende ahora de las personas que lo usen.
+
+## Disponibilidad (a diciembre de 2026)
+
+[A diciembre de 2026] Muse, la IA gratuita que se utiliza en esta guía, solo está disponible en cuatro países: Estados Unidos, Canadá, Japón y Singapur. España y los países de América Latina no están incluidos. Poder usarla no depende del idioma que hables, sino del país en el que vives: si vives en uno de esos cuatro países, puedes usarla también en español. Existen agentes de trabajo similares de otras empresas, pero la mayoría son de pago. Esta página se actualizará a medida que se amplíe la disponibilidad.
+
+## Dos tipos de usuarios
+
+Hay, a grandes rasgos, dos tipos de personas que usan este conjunto.
+
+A un tipo le basta la muestra tal como está. Las páginas de paseos son en su
+mayoría de este tipo: sigues los pasos, pones tu propio registro y tus fotos, y
+sale una página de la misma forma. Tener pocos lugares donde dudar es lo bueno
+de esta forma.
+
+El otro tipo empieza con la intención de cambiar las cosas a su manera. Los
+«Todos los álbumes», el «Muestrario de álbumes» y la «Cronología de álbumes»
+del músico son de este tipo: empieza por decidir cómo presentar tu propio
+catálogo de canciones. La muestra se entrega no como una forma terminada, sino
+como un punto de partida.
+
+Ninguno está por encima del otro. La bifurcación de la entrada — hacerlo como
+la muestra, o cambiarlo a tu manera — son exactamente estos dos tipos. La
+persona decide, la IA construye: esa división es la misma para ambos tipos de
+personas.
+
+### Cómo usarlo
+
+Entrega esta carpeta entera a tu propia IA (un agente que pueda trabajar con código y archivos, como Muse) junto con tus datos, y pídele que construya la tuya. Los datos dentro de los ejemplos son la especificación: no hay un manual aparte.
+
+Si no estás seguro de qué pedir primero, entrega a tu IA, tal cual, este texto de petición. Este sistema en sí se construyó con la misma división del trabajo: el diseño y las decisiones, de la persona; la implementación, de la IA. Esto no es una aplicación que termina cuando le metes los datos. Es el desarrollo con una IA, en sí mismo.
+
+```
+Eres quien implementa el sistema «Ruta y fotos». El diseño y las decisiones son míos (de la persona); la implementación es tuya.
+
+Primero, lee el README de esta carpeta. Después ejecuta la muestra (la página del mapa en map/) y comprueba qué pasa cuando se pulsa el botón de reproducción.
+
+Después, construye una página con mis datos. Te entregaré:
+- un archivo de ruta (TCX, GPX, o cualquier archivo con una ruta registrada)
+- unas cuantas fotos hechas por el camino
+
+Antes de empezar, pregúntame qué prefiero: la forma fácil — copiar la página de muestra tal cual y cambiar solo mis datos — o construirla a mi manera, cambiando cosas sobre la marcha. Pregúntame también, antes de empezar, qué debe pasar con la página terminada: verla solo dentro de mi teléfono, o crear un lugar de alojamiento para que otras personas también puedan verla. Si elijo la forma solo para el teléfono, pon las fotos y los datos en un único archivo HTML y entrégamelo: una forma que puedo guardar y simplemente abrir para verla (esta forma está confirmada en Android; en un iPhone todavía no se ha probado, así que no sabemos si funciona. Si no funciona, guíame hacia una forma alojada, como Neocities o GitHub Pages, y dime que cuente cómo me fue en los comentarios del vídeo de muestra o un lugar similar). Dime también que el comentario lo puedo escribir yo o tú. Si elijo el alojamiento y después elijo la forma privada (protegida con contraseña), pon todos los archivos de la página dentro de la zona protegida con contraseña, y dime con honestidad que este cierre es sencillo, no una seguridad fuerte. Si elijo la forma fácil, usa el mecanismo de la muestra exactamente como está y termina cambiando solo mis datos. Si todavía no tengo los materiales, guiarme también es tu trabajo. Indícame una aplicación de registro que pueda exportar la ruta como archivo (por ejemplo, Wikiloc, tanto en Android como en iPhone), y dime que salga a pasear, grabe la ruta y haga fotos por el camino. Para exportar los datos del paseo, investiga tú cómo se exporta desde la aplicación que uso, y después pregúntame cómo quiero proceder. Si elegí la forma alojada, para esa cuenta de alojamiento guíame solo por los pasos de creación de la cuenta. La cuenta la creo con mis propias manos. Una cuenta es algo que creo yo; no es algo que cree una IA. Nunca crees la cuenta en mi lugar. Que una IA cree una cuenta por su cuenta no es algo bueno, socialmente. Al guiarme en la creación de la cuenta, pregúntame: «Crea la cuenta tú mismo, por favor. Una vez que exista, si me dices el ID, iniciaré sesión y haré la instalación y la colocación de los archivos por ti. ¿Te parece bien?». Una vez que la cuenta exista, te diré su ID (la dirección de correo electrónico). Sin que te lo digan, no puedes iniciar sesión ni hacerte cargo. Inicia sesión con el ID que te di y hazte cargo desde ahí: es simplemente más fácil. Los ajustes de la página web y la colocación de los archivos también son trabajo de tu lado. Muéstrame la página terminada. Si algo se ve raro, te lo diré. Cuando tenga dos o más páginas de paseo, muéstrame primero la página de lista de la muestra («Paseos hasta ahora»), para que pueda ver que ya existe una. Después pregúntame si quiero una página con la lista de mis paseos, enlazada desde el principio, como la que tiene la muestra. Si digo que sí, construye mi página de lista siguiendo la forma de la de muestra. Si digo que quiero construir una exposición de música — una presentación de todos los álbumes, un muestrario de álbumes o una cronología de álbumes — constrúyela con los datos de mis canciones, siguiendo la forma de la muestra. Este uso todavía no ha tenido una prueba de confirmación. Si sale bien, dime que lo cuente en los comentarios del vídeo de muestra o un lugar similar, para que pueda reflejarse en la página guía. Dime también que el comentario lo puedo escribir yo o tú.
+
+Reglas:
+1. Copia el mecanismo (código y estilos) de la muestra tal cual y cambia solo los datos. No arregles las cosas a base de parches; copiar lo correcto es el principio.
+2. Las posiciones de las fotos no necesitan ser los lugares exactos donde se hicieron; repártelas de manera uniforme por fracción de la distancia total. Este sistema es para mirar y disfrutar, no para medir. Prefiere «que nada se sienta raro» a la precisión.
+3. La visualización en movimiento (el mapa se acerca durante la reproducción y las fotos aparecen en orden) es también lo que hace que las posiciones aproximadas no se noten. No la quites.
+4. No añadas funciones extra. El criterio de diseño es: simple, amable y con aspecto divertido.
+5. Prueba primero la página terminada con un conjunto corto de datos, y después pasa a los datos reales.
+6. Cuando des una URL, preséntala como un enlace que se pueda tocar, no como una dirección escrita en texto. No hagas que la persona la abra en un navegador por sí misma.
+
+Si algo no está claro, pregúntame en lugar de adivinar.
+Si algo no funciona (la muestra no se ejecuta, la forma de los datos no encaja, etcétera), no improvises una solución: primero vuelve atrás y relee la sección correspondiente del README.
+```
+
+- `map/`: la versión del mapa. La ruta y las fotos están incrustadas en el HTML como datos.
+  - La ruta es una secuencia de coordenadas con distancias acumuladas. Si tu TCX no tiene distancias por punto, haz que se calculen a partir de las coordenadas.
+  - En un TCX de MapMyWalk, las posiciones y las distancias se registran en trackpoints separados y alternos. Interpola la serie de distancias por tiempo y asígnala a las posiciones. Calcular la distancia solo desde las coordenadas se pasa de largo (alrededor de un +14 % en nuestro ejemplo). El nombre del lugar del subtítulo y los pies de foto no están en el TCX: el nombre del lugar lo decide quien lo hace, y los pies se escriben mirando las fotos, o se confirman con su dueño.
+  - Cada foto lleva `frac` (su posición a lo largo de la ruta, 0–1) y `pos` (la latitud/longitud del punto de la ruta en esa fracción). La visualización se dispara en el punto de la ruta más cercano a `pos`.
+  - Un buen valor por defecto para `frac` es una división uniforme por el orden de las fotos (para 2 fotos, alrededor de 1/3 y 2/3). El ambiente por encima de la precisión.
+- `timeline/`: la versión de línea de tiempo. Los datos son `albums.json` (una lista de año, título, nombre de archivo de imagen). Las imágenes van en `jackets/`, y el orden de la lista es el orden de visualización.
+- `album/`: la versión de álbum. Los datos son una lista de pistas dentro del HTML (título, ID de vídeo de YouTube, segundo de inicio por pista). Al tocar una miniatura se reproduce el vídeo de esa pista durante 15 segundos desde su punto de inicio, y después vuelve por sí solo a la pantalla de la ruta (el vídeo en sí no tiene controles). El sonido durante el recorrido es un único archivo de audio unido de antemano (`bg4.mp3` en el ejemplo), reproducido al paso de la posición. La imagen de portada del álbum (`jacket.jpg`) está bajo el escenario.
+- `albums-intro/`: la versión de presentación de todos los álbumes: la alineación de la línea de tiempo más el «sonido que recorre» de la versión de álbum. Los datos son una lista de álbumes dentro del HTML (año, título, primera pista, imagen de portada, ID de lista de reproducción de YouTube). El sonido durante el recorrido es un único archivo unido (`bg.mp3`) de 4 segundos de la primera pista de cada álbum. Al tocar una portada suenan 15 segundos de la primera pista de ese álbum (archivos de audio en `clips/`). La portada del álbum actual está grande y borrosa bajo el escenario, como fondo.
+- El orden de las fotos es el orden de nombre de archivo / orden de la lista, y ese es el orden de visualización.
+- Cada ejemplo viene en dos formas: `index.html` (una página completa) y `embed.html` (una versión compacta para incrustar como «ventana» en otra página).
+- `top-sample.html` es una página superior de ejemplo que muestra cómo se colocan las ventanas en una página real. La ventana de la página principal de remu.jp es `embed.html` incrustado con un iframe.
+
+```html
+<iframe src="embed.html" style="width:100%;max-width:640px;height:520px;border:1px solid #cccccc" title="Route and Photos"></iframe>
+```
+
+### Crédito y licencia
+
+De Remu Link–Goma. Diseño y decisiones de Remu Link; implementación de su IA, Goma (Muse).
+
+Licencia MIT: consulta `LICENSE`. Úsalo, cámbialo y compártelo libremente.
+La licencia MIT cubre el sistema en sí (código y plantillas). Los clips de audio, las imágenes de portada y las fotos de las páginas de muestra son solo vistas previas; sus derechos de autor siguen siendo de Remu Link y no están cubiertos por la licencia MIT (consulta `NOTICE`).
+
+La versión del mapa usa Leaflet (BSD 2-Clause); mantén su atribución, por favor.
