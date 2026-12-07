@@ -20,6 +20,10 @@
 - 年表版とアルバム版は、線の上をドラッグしても動かせます。
   どの位置でも、どれか1つのカードが常に出ています。
 
+## ご利用にあたって（2026年12月現在）
+
+この作り方で使う無料のAI「ミューズ」は、2026年12月現在、アメリカ・カナダ・日本・シンガポールの4か国で使えます。使えるかどうかは言語ではなく、住んでいる国で決まります。同種の作業エージェントは他社からも出ていますが、多くは有料です。対応国が広がったら、この説明を更新します。
+
 ## 実例（実際に動いているもの）
 
 - 散歩版: https://remulink-goma.github.io/route-and-photos/map/
@@ -183,6 +187,10 @@ All you need is a smartphone, the record and photos of your own walk, and
 your own sense of how it should look. This page, and the system itself,
 were made in exactly that division of labour. Whether the attempt reaches
 people is now up to the people who use it.
+
+## Availability (as of December 2026)
+
+The free AI used in this how-to, Muse, is available as of December 2026 in four countries only: the United States, Canada, Japan, and Singapore. Whether you can use it depends on the country you live in, not the language you speak. Similar working agents exist from other companies, but most are paid. This note will be updated as availability expands.
 
 ## Two kinds of users
 
