@@ -1,5 +1,7 @@
 # ルートと写真（Route and Photos）
 
+無料のミューズで作れます。GeminiとManusでも、作れることを確認しました。国や制限の詳しい話は下にあります。
+
 地図データ形式を「絵のフォーマット」として使い、その上にルート（線）を走らせ、
 写真を順番に表示する、小さなウェブプレイヤーです。
 
@@ -19,14 +21,6 @@
 - 写真をタッチすると、全画面で大きく表示されます（もう一度タッチで閉じます）。
 - 年表版とアルバム版は、線の上をドラッグしても動かせます。
   どの位置でも、どれか1つのカードが常に出ています。
-
-## ご利用にあたって（2026年12月現在）
-
-[2026年12月11日現在] ここで使う無料のAI「ミューズ（Muse）」（無料プランには上限があります）は、48か国＋香港で使えます。アメリカ、カナダ、メキシコ、ブラジル、イギリス、EU加盟27か国、スイス、ノルウェー、アイスランド、リヒテンシュタイン、日本、韓国、台湾、シンガポール、オーストラリア、ニュージーランド、サウジアラビア、アラブ首長国連邦、カタール、クウェート、バーレーン、オマーン、そして香港です。日本も含まれています。使えるかどうかは言語ではなく、住んでいる国で決まります。同種の作業エージェントは他社からも出ていますが、多くは有料です。対応が広がったら、この説明を更新します。
-
-[2026年12月12日確認] Google Geminiの無料の「タスク」でも作れることを実際に試しました。ガイドのURLとGPXと写真を渡すと、散歩ページ一式（HTMLと写真のzip）が出来ます。Geminiのタスクは日本を含む約190か国・地域で使えます（EEA・イギリス・スイス・ナイジェリアは対象外。18歳以上、個人のGoogleアカウント、Gemini履歴オン）。ただし2026年12月時点では、サーバーへ上げる所だけはGeminiでは出来ないので、出来たzipを自分で無料サーバーに上げてください。
-
-[2026年12月12日確認] Manusの無料プランでも実際に試しました。ガイドのURLとGPXと写真3枚を渡すと、見本を土台にした動く散歩ページのzipが出来ました。全画面で大きくなり、写真も移動し、ルート上の1、2、3のような番号もありません。作業は41クレジットで、無料枠（1日300クレジット、月1,500まで）の中で終わりました。ただし私たちの確認では、無料で添付できたのは合計4ファイルまで（GPX＋写真3枚）で、5つ目は別のタスクでも止まりました。写真の多い散歩にはきつい制限です。写真はHTMLに埋め込まれ、地図の表示にはネット接続が必要です。日本では使えましたが、対応国の一覧は公式に確認できませんでした。私たちの確認では、FC2管理画面がタイムアウトで開かなかったので、出来たzipは自分で無料サーバーに上げてください。
 
 ## 実例（実際に動いているもの）
 
@@ -55,6 +49,14 @@
 そして「こうしたい」という感覚だけです。
 このページも、この仕組み自体も、その分担で作られました。
 試みが届くかどうかは、これから使う人たちが決めます。
+
+## ご利用にあたって（2026年12月現在）
+
+[2026年12月11日現在] ここで使う無料のAI「ミューズ（Muse）」（無料プランには上限があります）は、48か国＋香港で使えます。アメリカ、カナダ、メキシコ、ブラジル、イギリス、EU加盟27か国、スイス、ノルウェー、アイスランド、リヒテンシュタイン、日本、韓国、台湾、シンガポール、オーストラリア、ニュージーランド、サウジアラビア、アラブ首長国連邦、カタール、クウェート、バーレーン、オマーン、そして香港です。日本も含まれています。使えるかどうかは言語ではなく、住んでいる国で決まります。同種の作業エージェントは他社からも出ていますが、多くは有料です。対応が広がったら、この説明を更新します。
+
+[2026年12月12日確認] Google Geminiの無料の「タスク」でも作れることを実際に試しました。ガイドのURLとGPXと写真を渡すと、散歩ページ一式（HTMLと写真のzip）が出来ます。Geminiのタスクは日本を含む約190か国・地域で使えます（EEA・イギリス・スイス・ナイジェリアは対象外。18歳以上、個人のGoogleアカウント、Gemini履歴オン）。ただし2026年12月時点では、サーバーへ上げる所だけはGeminiでは出来ないので、出来たzipを自分で無料サーバーに上げてください。
+
+[2026年12月12日確認] Manusの無料プランでも実際に試しました。ガイドのURLとGPXと写真3枚を渡すと、見本を土台にした動く散歩ページのzipが出来ました。全画面で大きくなり、写真も移動し、ルート上の1、2、3のような番号もありません。作業は41クレジットで、無料枠（1日300クレジット、月1,500まで）の中で終わりました。ただし私たちの確認では、無料で添付できたのは合計4ファイルまで（GPX＋写真3枚）で、5つ目は別のタスクでも止まりました。写真の多い散歩にはきつい制限です。写真はHTMLに埋め込まれ、地図の表示にはネット接続が必要です。日本では使えましたが、対応国の一覧は公式に確認できませんでした。私たちの確認では、FC2管理画面がタイムアウトで開かなかったので、出来たzipは自分で無料サーバーに上げてください。
 
 ## 使う人は、二種類います
 
@@ -149,6 +151,8 @@ AIの方へ（散歩ページの表示で外さない所）：見本のコード
 ---
 
 ## English
+
+You can make it with the free Muse where it is available. We have also tested Gemini and Manus. The details on countries and limits are below.
 
 **Route and Photos** is a tiny web player that treats map data as a picture format: a route (a line) travels across it, and photos appear in order along the way.
 
@@ -300,6 +304,8 @@ If you replace a photo file while keeping the same file name, viewers' browsers 
 
 ## Español
 
+Puedes hacerlo con Muse gratuito donde está disponible (España y México incluidos). También probamos Gemini y Manus; qué sirve en cada país y los límites están más abajo.
+
 **Ruta y fotos** es un pequeño reproductor web que trata los datos de un mapa como un formato de imagen: una ruta (una línea) lo recorre, y las fotos aparecen en orden por el camino.
 
 - Comenzó como una forma de mostrar paseos: una ruta sobre un mapa, con las fotos hechas por el camino (`map/`).
@@ -432,6 +438,8 @@ La versión del mapa usa Leaflet (BSD 2-Clause); mantén su atribución, por fav
 
 
 ## Português
+
+Você pode fazer com o Muse gratuito onde ele está disponível (Brasil e Portugal incluídos). Também testamos o Gemini e o Manus; o que serve em cada país e os limites estão mais abaixo.
 
 
 **Rota e fotos** é um pequeno reprodutor web que trata os dados de um mapa como um formato de imagem: uma rota (uma linha) o percorre, e as fotos aparecem em ordem pelo caminho.
@@ -619,6 +627,8 @@ A versão do mapa usa o Leaflet (BSD 2-Clause); mantenha a sua atribuição, por
 
 ## 한국어
 
+무료 Muse로 만들 수 있습니다. Gemini와 Manus도 실제로 시험했습니다. 나라와 제한에 관한 자세한 내용은 아래에 있습니다.
+
 
 **경로와 사진**은 지도 데이터를 하나의 이미지 형식처럼 다루는 작은 웹 플레이어입니다: 경로(하나의 선)가 그 위를 지나가고, 사진들이 길을 따라 순서대로 나타납니다.
 
@@ -803,6 +813,8 @@ MIT 라이선스는 시스템 자체 (코드와 템플릿)를 다룹니다. 예�
 지도 버전은 Leaflet (BSD 2-Clause)을 사용합니다; 그 출처 표시를 유지해 주세요.
 
 ## Français
+
+Tu peux la faire avec Muse gratuit là où il est disponible, notamment en France, en Belgique, en Suisse et au Canada. Nous avons aussi testé Gemini et Manus ; dans l'EEE, au Royaume-Uni et en Suisse, les tâches Gemini ne sont pas disponibles. Les pays et les limites sont détaillés plus bas.
 
 
 **Parcours et photos** est un petit lecteur web qui traite les données d'une carte comme un format d'image : un parcours (une ligne) le traverse, et les photos apparaissent dans l'ordre le long du chemin.
@@ -989,6 +1001,8 @@ La version carte utilise Leaflet (BSD 2-Clause) ; garde son attribution, s'il te
 
 ## Deutsch
 
+Du kannst sie mit dem kostenlosen Muse machen, wo es verfügbar ist, darunter Deutschland, Österreich und die Schweiz. Wir haben auch Gemini und Manus ausprobiert; im EWR, im Vereinigten Königreich und in der Schweiz ist der Aufgaben-Modus von Gemini nicht verfügbar. Länder und Limits stehen weiter unten.
+
 
 **Route und Fotos** ist ein kleiner Web-Player, der Kartendaten wie ein Bildformat behandelt: Eine Route (eine Linie) läuft hindurch, und die Fotos erscheinen der Reihe nach entlang des Weges.
 
@@ -1173,6 +1187,8 @@ Die MIT-Lizenz deckt das System selbst (Code und Vorlagen). Die Audioclips, Cove
 Die Kartenversion benutzt Leaflet (BSD 2-Clause); behalte bitte seine Attribution.
 
 ## Italiano
+
+Puoi farla con Muse gratuito dove è disponibile, Italia compresa. Abbiamo provato anche Gemini e Manus; nel SEE, nel Regno Unito e in Svizzera la modalità attività di Gemini non è disponibile. Paesi e limiti sono più sotto.
 
 
 **Percorso e foto** è un piccolo lettore web che tratta i dati di una mappa come un formato di immagine: un percorso (una linea) lo attraversa, e le foto appaiono in ordine lungo il cammino.
@@ -1360,6 +1376,8 @@ La versione mappa usa Leaflet (BSD 2-Clause); mantieni la sua attribuzione, per 
 
 ## Nederlands
 
+Je kunt haar maken met het gratis Muse waar het beschikbaar is, waaronder Nederland en België. We hebben ook Gemini en Manus uitgeprobeerd; in de EER, het Verenigd Koninkrijk en Zwitserland is de takenmodus van Gemini niet beschikbaar. Landen en limieten staan verderop.
+
 
 **Route en foto's** is een kleine webspeler die kaartgegevens behandelt als een afbeeldingsformaat: een route (een lijn) loopt erdoorheen, en de foto's verschijnen op volgorde langs de weg.
 
@@ -1545,6 +1563,8 @@ De kaartversie gebruikt Leaflet (BSD 2-Clause); behoud de attributie, alsjeblief
 
 
 ## हिन्दी
+
+भारत में Muse अभी उपलब्ध नहीं है, लेकिन Google Gemini के मुफ़्त टास्क मोड से यह बन सकता है। Manus को भी आज़माया गया है। देशों और सीमाओं की जानकारी नीचे है।
 
 
 **रूट और फ़ोटो** एक छोटा-सा वेब प्लेयर है जो मैप के डेटा को एक इमेज फ़ॉर्मैट की तरह बरतता है: एक रूट (एक लाइन) उसमें से गुज़रता है, और फ़ोटो रास्ते के साथ क्रम से प्रकट होती हैं।
@@ -1732,6 +1752,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 
 ## العربية
 
+يمكنك صنعها بواسطة Muse المجاني حيثما كان متاحاً، ومن ذلك دول الخليج الست. وجرّبنا أيضاً Gemini وManus. تفاصيل الدول والحدود في الأسفل.
+
 
 **المسار والصور** مشغّل ويب صغير يعامل بيانات الخريطة كأنها صيغة صورة: يمرّ مسار (خط) عبرها، وتظهر الصور بالترتيب على طول الطريق.
 
@@ -1917,6 +1939,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 
 
 ## 中文
+
+Muse 可在新加坡、台湾和香港等地免费使用，但不包括中国大陆。我们也实际试了 Gemini 和 Manus。国家和限制的详细说明在下面。
 
 
 **路线与照片** 是一个小小的网页播放器，它把地图数据当作一种图像格式来对待：一条路线（线）从中穿过，照片沿着路按顺序出现。
