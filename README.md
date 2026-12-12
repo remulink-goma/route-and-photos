@@ -133,6 +133,8 @@
 <iframe src="embed.html" style="width:100%;max-width:640px;height:520px;border:1px solid #cccccc" title="ルートと写真"></iframe>
 ```
 
+AIの方へ（散歩ページの表示で外さない所）：見本のコードをそのままコピーするのが基本です。作り直す場合も、写真は地図の中の1枚のカードで見せ、写真が替わるたびに、ルートと現在の位置をなるべく隠さない場所へ滑らかに移動させてください。同じ場所に固定しないでください。ルート上には、写真の番号（1、2、3…）や写真マーカー、リングを置かないでください。置くのは、進んでいく歩行者の点だけです。PCの広い画面や全画面では、固定幅に閉じ込めず、地図と写真カードが表示領域に合わせて大きくなるようにしてください。
+
 ## 名義とライセンス
 
 作： レムリンク−ゴマ（Remu Link–Goma）
@@ -260,6 +262,8 @@ If something does not work (the sample will not run, the data shape does not fit
 ```html
 <iframe src="embed.html" style="width:100%;max-width:640px;height:520px;border:1px solid #cccccc" title="Route and Photos"></iframe>
 ```
+
+For the AI (points not to miss in how a walk page is displayed): the basic approach is to copy the sample code as it is. Even if you rebuild it, show the photos in a single card inside the map, and each time the photo changes, move the card smoothly to a place that hides the route and the current position as little as possible. Do not fix it in one place. Do not put photo numbers (1, 2, 3…), photo markers, or rings on the route; the only thing on it is the moving dot of the walker. On a wide PC screen or in full screen, do not trap the page at a fixed width: let the map and the photo card grow to fit the display area.
 
 ### Credit and license
 
@@ -408,6 +412,8 @@ Si algo no funciona (la muestra no se ejecuta, la forma de los datos no encaja, 
 ```html
 <iframe src="embed.html" style="width:100%;max-width:640px;height:520px;border:1px solid #cccccc" title="Route and Photos"></iframe>
 ```
+
+Para la IA (puntos que no hay que pasar por alto al mostrar una página de paseo): lo básico es copiar el código de ejemplo tal como está. Aunque lo rehagas, muestra las fotos en una sola tarjeta dentro del mapa y, cada vez que cambie la foto, mueve la tarjeta suavemente a un lugar que oculte lo menos posible la ruta y la posición actual. No la fijes en un solo sitio. No pongas números de foto (1, 2, 3…), marcadores de foto ni anillos sobre la ruta; lo único que va sobre ella es el punto de la persona que camina. En una pantalla ancha de PC o a pantalla completa, no encierres la página en un ancho fijo: haz que el mapa y la tarjeta de la foto crezcan según el área de visualización.
 
 ### Crédito y licencia
 
@@ -586,6 +592,8 @@ Se algo não funcionar (o exemplo não executa, a forma dos dados não encaixa, 
 
 ​```
 
+
+Para a IA (pontos que não se deve perder na exibição de uma página de caminhada): o básico é copiar o código de exemplo como ele é. Mesmo se refizer, mostre as fotos em um único cartão dentro do mapa e, a cada troca de foto, mova o cartão suavemente para um lugar que esconda o mínimo possível a rota e a posição atual. Não o fixe em um só lugar. Não coloque números de foto (1, 2, 3…), marcadores de foto nem anéis sobre a rota; a única coisa sobre ela é o ponto de quem está caminhando. Numa tela larga de PC ou em tela cheia, não prenda a página numa largura fixa: faça o mapa e o cartão da foto crescerem conforme a área de exibição.
 
 ### Crédito e licença
 
@@ -769,6 +777,8 @@ A versão do mapa usa o Leaflet (BSD 2-Clause); mantenha a sua atribuição, por
 ​```
 
 
+AI에게(산책 페이지 표시에서 놓치면 안 되는 점): 기본은 견본 코드를 그대로 복사하는 것입니다. 다시 만들 경우에도 사진은 지도 안의 카드 한 장으로 보여 주고, 사진이 바뀔 때마다 경로나 현재 위치를 가능한 한 가리지 않는 곳으로 카드를 부드럽게 이동시켜 주세요. 한곳에 고정하지 마세요. 경로 위에는 사진 번호(1, 2, 3…)나 사진 마커, 링을 놓지 마세요. 놓는 것은 나아가는 보행자의 점뿐입니다. PC의 넓은 화면이나 전체 화면에서는 고정된 너비에 가두지 말고, 지도와 사진 카드가 표시 영역에 맞춰 커지게 해 주세요.
+
 ### 크레딧과 라이선스
 
 
@@ -949,6 +959,8 @@ Si quelque chose ne fonctionne pas (l'exemple ne s'exécute pas, la forme des do
 
 ​```
 
+
+Pour l'IA (points à ne pas manquer dans l'affichage d'une page de promenade) : la base est de copier le code d'exemple tel quel. Même si tu le refais, montre les photos dans une seule carte à l'intérieur de la carte géographique et, à chaque changement de photo, déplace-la en douceur vers un endroit qui cache le moins possible l'itinéraire et la position actuelle. Ne la fixe pas à un seul endroit. Ne mets ni numéros de photo (1, 2, 3…), ni marqueurs de photo, ni anneaux sur l'itinéraire ; la seule chose dessus est le point de la personne qui marche. Sur un large écran de PC ou en plein écran, n'enferme pas la page dans une largeur fixe : fais grandir la carte géographique et la carte photo selon la zone d'affichage.
 
 ### Crédit et licence
 
@@ -1131,6 +1143,8 @@ Wenn etwas nicht funktioniert (das Beispiel läuft nicht, die Datenform passt ni
 ​```
 
 
+Für die KI (Punkte, die bei der Anzeige einer Spaziergangsseite nicht fehlen dürfen): Die Grundlage ist, den Beispielcode so zu kopieren, wie er ist. Auch wenn du ihn neu baust, zeige die Fotos in einer einzigen Karte innerhalb der Landkarte und bewege sie bei jedem Foto-Wechsel sanft an eine Stelle, die Route und aktuelle Position möglichst wenig verdeckt. Fixiere sie nicht an einem Ort. Setze keine Fotonummern (1, 2, 3 …), Fotomarker oder Ringe auf die Route; darauf gehört nur der wandernde Punkt der gehenden Person. Auf einem breiten PC-Bildschirm oder im Vollbild darf die Seite nicht in einer festen Breite gefangen sein: Landkarte und Fotokarte sollen mit der Anzeigefläche wachsen.
+
 ### Credit und Lizenz
 
 
@@ -1311,6 +1325,8 @@ Se qualcosa non funziona (l'esempio non parte, la forma dei dati non combacia ec
 
 ​```
 
+
+Per l'IA (punti da non perdere nella visualizzazione di una pagina di passeggiata): la base è copiare il codice di esempio così com'è. Anche se lo rifai, mostra le foto in una sola scheda dentro la mappa e, a ogni cambio di foto, spostala dolcemente in un punto che nasconda il meno possibile il percorso e la posizione attuale. Non fissarla in un solo posto. Non mettere numeri delle foto (1, 2, 3…), marcatori delle foto o anelli sul percorso; sopra ci va solo il punto della persona che cammina. Su uno schermo PC largo o a schermo intero, non chiudere la pagina in una larghezza fissa: fai crescere mappa e scheda della foto secondo l'area di visualizzazione.
 
 ### Crediti e licenza
 
@@ -1494,6 +1510,8 @@ Als iets niet werkt (het voorbeeld start niet, de gegevensvorm klopt niet enz.),
 ​```
 
 
+Voor de AI (punten die je niet mag missen bij het tonen van een wandelpagina): de basis is de voorbeeldcode te kopiëren zoals hij is. Ook als je hem opnieuw bouwt, toon de foto's in één kaart in de plattegrond en verplaats die bij elke fotowissel soepel naar een plek die de route en de huidige positie zo min mogelijk afdekt. Zet haar niet vast op één plek. Zet geen fotonummers (1, 2, 3…), fotomarkers of ringen op de route; daar hoort alleen de bewegende stip van de wandelaar. Op een breed pc-scherm of in volledig scherm mag de pagina niet in een vaste breedte vastzitten: laat de plattegrond en de fotokaart meegroeien met het weergavegebied.
+
 ### Credits en licentie
 
 
@@ -1675,6 +1693,8 @@ De kaartversie gebruikt Leaflet (BSD 2-Clause); behoud de attributie, alsjeblief
 
 ​```
 
+
+AI के लिए (टहलने के पेज को दिखाने में न चूकने वाली बातें): मूल तरीका यह है कि उदाहरण के कोड को जैसा है वैसा ही कॉपी करें। अगर आप उसे फिर से बनाएँ भी, तो तस्वीरें मानचित्र के अंदर एक ही कार्ड में दिखाएँ, और हर बार तस्वीर बदलने पर कार्ड को सहजता से ऐसी जगह ले जाएँ जो रास्ते और मौजूदा स्थिति को जितना हो सके कम छिपाए। उसे एक ही जगह स्थिर न करें। रास्ते पर तस्वीरों के नंबर (1, 2, 3…), तस्वीर मार्कर या रिंग न लगाएँ; उस पर केवल चलने वाले का आगे बढ़ता बिंदु होता है। PC की चौड़ी स्क्रीन या फ़ुल स्क्रीन में पेज को तय चौड़ाई में न बाँधें: मानचित्र और तस्वीर कार्ड को प्रदर्शन क्षेत्र के अनुसार बड़ा होने दें।
 
 ### क्रेडिट और लाइसेंस
 
@@ -1858,6 +1878,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 ​```
 
 
+إلى الذكاء الاصطناعي (نقاط لا ينبغي تفويتها في عرض صفحة المشي): الأساس هو نسخ كود المثال كما هو. وحتى إن أعدت بناءه، اعرض الصور في بطاقة واحدة داخل الخريطة، وفي كل مرة تتغير فيها الصورة انقل البطاقة بسلاسة إلى مكان يحجب المسار والموضع الحالي بأقل قدر ممكن. لا تثبّتها في مكان واحد. لا تضع على المسار أرقام الصور (1، 2، 3…) ولا علامات للصور ولا حلقات؛ الشيء الوحيد عليه هو نقطة الشخص الذي يمشي. وعلى شاشة كمبيوتر عريضة أو في ملء الشاشة، لا تحبس الصفحة في عرض ثابت: اجعل الخريطة وبطاقة الصورة تكبران بما يناسب منطقة العرض.
+
 ### الاعتمادات والترخيص
 
 
@@ -2039,6 +2061,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 
 ​```
 
+
+给AI（散步页面显示时不要漏掉的要点）：基本做法是原样复制示例代码。即使重新制作，也要把照片放在地图内的一张卡片里显示，每次照片更换时，把卡片平滑地移到尽量不遮挡路线和当前位置的地方。不要把它固定在一个位置。路线上不要放照片编号（1、2、3…）、照片标记或圆环；路线上只有前进中的步行者的圆点。在PC的宽屏幕或全屏时，不要把页面困在固定宽度里：让地图和照片卡片随显示区域变大。
 
 ### 致谢与许可证
 
