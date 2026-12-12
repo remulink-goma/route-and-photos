@@ -26,6 +26,8 @@
 
 [2026年12月12日確認] Google Geminiの無料の「タスク」でも作れることを実際に試しました。ガイドのURLとGPXと写真を渡すと、散歩ページ一式（HTMLと写真のzip）が出来ます。Geminiのタスクは日本を含む約190か国・地域で使えます（EEA・イギリス・スイス・ナイジェリアは対象外。18歳以上、個人のGoogleアカウント、Gemini履歴オン）。ただし2026年12月時点では、サーバーへ上げる所だけはGeminiでは出来ないので、出来たzipを自分で無料サーバーに上げてください。
 
+[2026年12月12日確認] Manusの無料プランでも実際に試しました。ガイドのURLとGPXと写真3枚を渡すと、見本を土台にした動く散歩ページのzipが出来ました。全画面で大きくなり、写真も移動し、ルート上の1、2、3のような番号もありません。作業は41クレジットで、無料枠（1日300クレジット、月1,500まで）の中で終わりました。ただし私たちの確認では、無料で添付できたのは合計4ファイルまで（GPX＋写真3枚）で、5つ目は別のタスクでも止まりました。写真の多い散歩にはきつい制限です。写真はHTMLに埋め込まれ、地図の表示にはネット接続が必要です。日本では使えましたが、対応国の一覧は公式に確認できませんでした。私たちの確認では、FC2管理画面がタイムアウトで開かなかったので、出来たzipは自分で無料サーバーに上げてください。
+
 ## 実例（実際に動いているもの）
 
 - 散歩版: https://remulink-goma.github.io/route-and-photos/map/
@@ -198,6 +200,8 @@ people is now up to the people who use it.
 
 [Checked December 12, 2026] We actually tested Google Gemini's free Tasks mode: give it this guide's URL, your GPX and your photos, and it builds the whole walk page as a zip of HTML and photos. Tasks in Gemini is free in about 190 countries and territories (not the EEA, the United Kingdom, Switzerland or Nigeria; 18+, a personal Google account, Gemini history on). As of December 2026, though, Gemini cannot do the upload itself, so put the finished zip on your free server yourself.
 
+[Checked December 12, 2026] We also actually tested Manus on its free plan. Given this guide's URL, a GPX and three photos, it built a working walk page, based on the sample, as a zip. It grows in full screen, the photo moves, and there are no 1, 2, 3 numbers on the route. The work used 41 credits, inside the free allowance (300 credits a day, up to 1,500 a month). In our test, though, the free plan accepted only four files in total (the GPX plus three photos), and a fifth file was stopped even in another task. That is a tight limit for a walk with many photos. The photos are embedded in the HTML, and the map needs an internet connection. We could not confirm an official list of supported countries, so please check what Manus itself shows for your country. In our test, FC2's management screen did not open (it timed out), so please upload the finished zip to a free server yourself.
+
 ## Two kinds of users
 
 There are, broadly, two kinds of people who use this set.
@@ -348,6 +352,8 @@ a la gente depende ahora de las personas que lo usen.
 
 [Comprobado el 12 de diciembre de 2026] Probamos de verdad el modo gratuito de tareas de Google Gemini: si le das la URL de esta guía, tu GPX y tus fotos, crea la página de la caminata completa en un zip con el HTML y las fotos. Está disponible en unos 190 países y territorios, pero no en el EEE (España incluida), el Reino Unido, Suiza ni Nigeria (mayores de 18 años, cuenta personal de Google, historial de Gemini activado). En diciembre de 2026, eso sí, Gemini no puede subirla por ti: sube tú el zip terminado a tu servidor gratuito.
 
+[Comprobado el 12 de diciembre de 2026] También probamos de verdad Manus en su plan gratuito. Con la URL de esta guía, un GPX y tres fotos, creó en un zip una página de caminata que funciona, basada en el ejemplo. Se agranda a pantalla completa, la foto se mueve y no hay números 1, 2, 3 sobre la ruta. El trabajo usó 41 créditos, dentro del margen gratuito (300 créditos al día, hasta 1.500 al mes). En nuestra prueba, eso sí, el plan gratuito solo aceptó cuatro archivos en total (el GPX y tres fotos), y un quinto archivo se detuvo incluso en otra tarea. Es un límite duro para una caminata con muchas fotos. Las fotos van incrustadas en el HTML y el mapa necesita conexión a internet. No pudimos confirmar una lista oficial de países compatibles, así que comprueba lo que muestre el propio Manus para tu país. En nuestra prueba, la pantalla de administración de FC2 no se abrió (se agotó el tiempo de espera), así que sube tú mismo el zip terminado a un servidor gratuito.
+
 ## Dos tipos de usuarios
 
 Hay, a grandes rasgos, dos tipos de personas que usan este conjunto.
@@ -497,6 +503,8 @@ Você só precisa de um smartphone, o registro e as fotos da sua própria caminh
 [Em 11 de dezembro de 2026] O Muse, a IA gratuita usada aqui (o plano gratuito tem limites), está disponível em 48 países mais Hong Kong: Estados Unidos, Canadá, México, Brasil, Reino Unido, os 27 países da UE, Suíça, Noruega, Islândia, Liechtenstein, Japão, Coreia do Sul, Taiwan, Singapura, Austrália, Nova Zelândia, Arábia Saudita, Emirados Árabes Unidos, Catar, Kuwait, Bahrein, Omã e Hong Kong. O Brasil e Portugal estão incluídos. Poder usá-lo não depende do idioma que você fala, mas do país onde você mora. Existem agentes de trabalho semelhantes de outras empresas, mas a maioria é paga. Esta explicação será atualizada à medida que a disponibilidade aumentar.
 
 [Verificado em 12 de dezembro de 2026] Testamos de verdade o modo gratuito de tarefas do Google Gemini: dando a URL deste guia, o seu GPX e as suas fotos, ele cria a página da caminhada inteira num zip com o HTML e as fotos. Está disponível em cerca de 190 países e territórios, mas não no EEE (Portugal incluído), no Reino Unido, na Suíça nem na Nigéria (18 anos ou mais, conta pessoal do Google, histórico do Gemini ligado). Em dezembro de 2026, porém, o Gemini não consegue fazer o upload: coloque você mesmo o zip pronto no seu servidor gratuito.
+
+[Verificado em 12 de dezembro de 2026] Também testamos de verdade o Manus no plano gratuito. Com a URL deste guia, um GPX e três fotos, ele criou num zip uma página de caminhada que funciona, baseada no exemplo. Fica maior em tela cheia, a foto se move e não há números 1, 2, 3 sobre a rota. O trabalho usou 41 créditos, dentro da cota gratuita (300 créditos por dia, até 1.500 por mês). No nosso teste, porém, o plano gratuito só aceitou quatro arquivos no total (o GPX e três fotos), e um quinto arquivo foi barrado mesmo em outra tarefa. É um limite apertado para uma caminhada com muitas fotos. As fotos ficam embutidas no HTML e o mapa precisa de conexão com a internet. Não conseguimos confirmar uma lista oficial de países atendidos, por isso veja o que o próprio Manus mostra para o seu país. No nosso teste, a tela de administração do FC2 não abriu (deu tempo esgotado), por isso envie você mesmo o zip pronto para um servidor gratuito.
 
 
 ## Dois tipos de usuários
@@ -682,6 +690,8 @@ A versão do mapa usa o Leaflet (BSD 2-Clause); mantenha a sua atribuição, por
 
 [2026년 12월 12일 확인] Google Gemini의 무료 '작업' 모드로도 만들 수 있는지 실제로 시험했습니다. 이 가이드의 URL과 GPX와 사진을 주면, 산책 페이지 한 벌(HTML과 사진이 든 zip)이 만들어집니다. Gemini 작업은 약 190개 국가·지역에서 쓸 수 있습니다(EEA·영국·스위스·나이지리아는 제외. 18세 이상, 개인 Google 계정, Gemini 기록 켜짐). 다만 2026년 12월 시점에서는 서버에 올리는 것만은 Gemini가 못 하므로, 완성된 zip은 직접 무료 서버에 올려 주세요.
 
+[2026년 12월 12일 확인] Manus의 무료 플랜으로도 실제로 시험했습니다. 이 가이드의 URL과 GPX와 사진 3장을 주면, 견본을 토대로 한 작동하는 산책 페이지 zip이 만들어집니다. 전체 화면에서 커지고, 사진도 움직이며, 경로 위에 1, 2, 3 같은 번호도 없습니다. 작업은 41크레딧으로 무료 범위(하루 300크레딧, 월 1,500까지) 안에서 끝났습니다. 다만 저희 확인에서는 무료로 첨부할 수 있었던 것이 모두 4개 파일까지(GPX＋사진 3장)였고, 다섯 번째 파일은 다른 작업에서도 막혔습니다. 사진이 많은 산책에는 빡빡한 제한입니다. 사진은 HTML에 들어가 있고, 지도를 보려면 인터넷 연결이 필요합니다. 지원 국가 목록은 공식적으로 확인하지 못했으므로, 쓸 수 있는지는 Manus의 표시로 확인해 주세요. 저희 확인에서는 FC2 관리 화면이 타임아웃으로 열리지 않았으므로, 완성된 zip은 직접 무료 서버에 올려 주세요.
+
 
 ## 두 종류의 사용자
 
@@ -864,6 +874,8 @@ Tu as seulement besoin d'un téléphone, de l'enregistrement et des photos de ta
 [Au 11 décembre 2026] Muse, l'IA gratuite utilisée ici (le plan gratuit a des limites), est disponible dans 48 pays plus Hong Kong : les États-Unis, le Canada, le Mexique, le Brésil, le Royaume-Uni, les 27 pays de l'UE, la Suisse, la Norvège, l'Islande, le Liechtenstein, le Japon, la Corée du Sud, Taïwan, Singapour, l'Australie, la Nouvelle-Zélande, l'Arabie saoudite, les Émirats arabes unis, le Qatar, le Koweït, Bahreïn, Oman et Hong Kong. La France, la Belgique, la Suisse et le Canada en font partie. Ce qui compte n'est pas la langue que tu parles, mais le pays où tu vis. Il existe des agents de travail semblables chez d'autres entreprises, mais la plupart sont payants. Cette explication sera mise à jour au fur et à mesure que la disponibilité s'étendra.
 
 [Vérifié le 12 décembre 2026] Nous avons réellement testé le mode tâches gratuit de Google Gemini : avec l'URL de ce guide, ton GPX et tes photos, il fabrique la page de promenade complète, en zip avec le HTML et les photos. Il est disponible dans environ 190 pays et territoires, mais pas dans l'EEE (la France et la Belgique comprises), au Royaume-Uni, en Suisse ni au Nigeria (18 ans et plus, compte Google personnel, historique Gemini activé) ; dans l'UE, c'est donc Muse qui reste la voie. En décembre 2026, Gemini ne peut pas non plus faire la mise en ligne : dépose toi-même le zip terminé sur ton serveur gratuit.
+
+[Vérifié le 12 décembre 2026] Nous avons aussi réellement testé Manus dans son offre gratuite. Avec l'URL de ce guide, un GPX et trois photos, il a fabriqué, en zip, une page de promenade qui fonctionne, fondée sur l'exemple. Elle grandit en plein écran, la photo se déplace et il n'y a pas de numéros 1, 2, 3 sur le parcours. Le travail a utilisé 41 crédits, dans l'allocation gratuite (300 crédits par jour, jusqu'à 1 500 par mois). Dans notre test, en revanche, l'offre gratuite n'a accepté que quatre fichiers en tout (le GPX et trois photos), et un cinquième fichier a été arrêté même dans une autre tâche. C'est une limite serrée pour une promenade avec beaucoup de photos. Les photos sont intégrées au HTML et la carte demande une connexion internet. Nous n'avons pas pu confirmer de liste officielle des pays pris en charge : vérifie donc ce que Manus affiche pour ton pays. Dans notre test, l'écran d'administration de FC2 ne s'est pas ouvert (délai d'attente dépassé) : dépose donc toi-même le zip terminé sur un serveur gratuit.
 
 
 ## Deux types d'utilisateurs
@@ -1048,6 +1060,8 @@ Du brauchst nur ein Telefon, die Aufzeichnung und die Fotos deines eigenen Spazi
 
 [Geprüft am 12. Dezember 2026] Wir haben den kostenlosen Aufgaben-Modus von Google Gemini wirklich ausprobiert: Mit der URL dieser Anleitung, deinem GPX und deinen Fotos baut er die ganze Spaziergang-Seite als Zip mit HTML und Fotos. Verfügbar ist er in rund 190 Ländern und Gebieten, aber nicht im EWR (Deutschland und Österreich eingeschlossen), im Vereinigten Königreich, in der Schweiz und in Nigeria (ab 18, persönliches Google-Konto, Gemini-Verlauf an); in der EU bleibt also Muse der Weg. Im Dezember 2026 kann Gemini den Upload außerdem nicht selbst erledigen: Lege das fertige Zip selbst auf deinen kostenlosen Server.
 
+[Geprüft am 12. Dezember 2026] Wir haben auch Manus im kostenlosen Plan wirklich ausprobiert. Mit der URL dieser Anleitung, einem GPX und drei Fotos baute er eine funktionierende Spaziergang-Seite auf Grundlage des Beispiels als Zip. Sie wird im Vollbild größer, das Foto bewegt sich, und es gibt keine Zahlen 1, 2, 3 auf der Route. Die Arbeit brauchte 41 Credits und blieb im kostenlosen Rahmen (300 Credits am Tag, bis zu 1.500 im Monat). In unserem Test nahm der kostenlose Plan allerdings nur vier Dateien insgesamt an (das GPX und drei Fotos), und eine fünfte Datei wurde auch in einer anderen Aufgabe gestoppt. Für einen Spaziergang mit vielen Fotos ist das eine enge Grenze. Die Fotos sind in das HTML eingebettet, und die Karte braucht eine Internetverbindung. Eine offizielle Liste der unterstützten Länder konnten wir nicht bestätigen; sieh deshalb nach, was Manus selbst für dein Land anzeigt. In unserem Test öffnete sich die FC2-Verwaltungsseite nicht (Zeitüberschreitung), lade das fertige Zip deshalb selbst auf einen kostenlosen Server hoch.
+
 
 ## Zwei Arten von Nutzern
 
@@ -1230,6 +1244,8 @@ Ti servono solo un telefono, la registrazione e le foto della tua passeggiata, e
 [All'11 dicembre 2026] L'IA gratuita usata qui, Muse (il piano gratuito ha dei limiti), è disponibile in 48 paesi più Hong Kong: gli Stati Uniti, il Canada, il Messico, il Brasile, il Regno Unito, i 27 paesi dell'UE, la Svizzera, la Norvegia, l'Islanda, il Liechtenstein, il Giappone, la Corea del Sud, Taiwan, Singapore, l'Australia, la Nuova Zelanda, l'Arabia Saudita, gli Emirati Arabi Uniti, il Qatar, il Kuwait, il Bahrein, l'Oman e Hong Kong. L'Italia ne fa parte. Se puoi usarla o no dipende dal paese in cui vivi, non dalla lingua che parli. Esistono agenti di lavoro simili anche di altre aziende, ma la maggior parte è a pagamento. Questa spiegazione verrà aggiornata man mano che i paesi disponibili aumenteranno.
 
 [Verificato il 12 dicembre 2026] Abbiamo provato davvero la modalità attività gratuita di Google Gemini: con l'URL di questa guida, il tuo GPX e le tue foto, crea l'intera pagina della passeggiata in uno zip con HTML e foto. È disponibile in circa 190 paesi e territori, ma non nel SEE (Italia compresa), nel Regno Unito, in Svizzera e in Nigeria (18 anni in su, account Google personale, cronologia Gemini attiva); nell'UE la strada resta quindi Muse. Nel dicembre 2026, inoltre, Gemini non può fare il caricamento: metti tu lo zip finito sul tuo server gratuito.
+
+[Verificato il 12 dicembre 2026] Abbiamo provato davvero anche Manus nel piano gratuito. Con l'URL di questa guida, un GPX e tre foto, ha creato in uno zip una pagina della passeggiata che funziona, basata sull'esempio. A schermo intero diventa più grande, la foto si muove e sul percorso non ci sono numeri 1, 2, 3. Il lavoro ha usato 41 crediti, dentro la quota gratuita (300 crediti al giorno, fino a 1.500 al mese). Nella nostra prova, però, il piano gratuito ha accettato solo quattro file in tutto (il GPX e tre foto), e un quinto file è stato fermato anche in un'altra attività. Per una passeggiata con molte foto è un limite stretto. Le foto sono incorporate nell'HTML e la mappa ha bisogno di una connessione internet. Non siamo riusciti a confermare un elenco ufficiale dei paesi supportati, quindi controlla che cosa mostra Manus per il tuo paese. Nella nostra prova la schermata di amministrazione di FC2 non si è aperta (tempo scaduto), quindi carica tu stesso lo zip finito su un server gratuito.
 
 
 ## Due tipi di utenti
@@ -1415,6 +1431,8 @@ Je hebt alleen een telefoon nodig, de opname en de foto's van je eigen wandeling
 
 [Gecontroleerd op 12 december 2026] We hebben de gratis takenmodus van Google Gemini echt uitgeprobeerd: met de URL van deze gids, je GPX en je foto's maakt hij de hele wandelingspagina als zip met HTML en foto's. Hij is beschikbaar in ongeveer 190 landen en gebieden, maar niet in de EER (Nederland en België inbegrepen), het Verenigd Koninkrijk, Zwitserland en Nigeria (18+, persoonlijk Google-account, Gemini-geschiedenis aan); in de EU blijft Muse dus de weg. In december 2026 kan Gemini het uploaden bovendien niet zelf doen: zet de kant-en-klare zip zelf op je gratis server.
 
+[Gecontroleerd op 12 december 2026] We hebben ook Manus in het gratis abonnement echt uitgeprobeerd. Met de URL van deze gids, een GPX en drie foto's maakte hij als zip een werkende wandelingspagina, gebaseerd op het voorbeeld. Ze wordt groter op volledig scherm, de foto beweegt mee en er staan geen cijfers 1, 2, 3 op de route. Het werk gebruikte 41 credits, binnen de gratis ruimte (300 credits per dag, tot 1.500 per maand). In onze test accepteerde het gratis abonnement alleen vier bestanden in totaal (de GPX en drie foto's), en een vijfde bestand werd ook in een andere taak tegengehouden. Voor een wandeling met veel foto's is dat een krappe grens. De foto's zitten in de HTML en de kaart heeft een internetverbinding nodig. Een officiële lijst van ondersteunde landen konden we niet bevestigen, dus kijk wat Manus zelf voor jouw land laat zien. In onze test opende het FC2-beheerscherm niet (time-out), dus upload de kant-en-klare zip zelf naar een gratis server.
+
 
 ## Twee soorten gebruikers
 
@@ -1598,6 +1616,8 @@ De kaartversie gebruikt Leaflet (BSD 2-Clause); behoud de attributie, alsjeblief
 [11 दिसंबर 2026 तक] यहाँ इस्तेमाल होने वाली मुफ़्त AI, Muse (मुफ़्त प्लान की सीमाएँ हैं), 48 देशों और हांगकांग में उपलब्ध है: अमेरिका, कनाडा, मेक्सिको, ब्राज़ील, यूनाइटेड किंगडम, EU के 27 देश, स्विट्ज़रलैंड, नॉर्वे, आइसलैंड, लिकटेंस्टीन, जापान, दक्षिण कोरिया, ताइवान, सिंगापुर, ऑस्ट्रेलिया, न्यूज़ीलैंड, सऊदी अरब, संयुक्त अरब अमीरात, क़तर, कुवैत, बहरीन, ओमान और हांगकांग। भारत अभी इसमें शामिल नहीं है। आप इसका इस्तेमाल कर सकते हैं या नहीं, यह इस पर निर्भर है कि आप किस देश में रहते हैं, इस पर नहीं कि आप कौन-सी भाषा बोलते हैं। इसी तरह के वर्किंग एजेंट दूसरी कंपनियों के पास भी हैं, लेकिन ज़्यादातर पेड हैं। उपलब्धता बढ़ने के साथ-साथ यह व्याख्या अपडेट की जाएगी।
 
 [12 दिसंबर 2026 को जाँचा गया] हमने Google Gemini के मुफ़्त टास्क मोड को सचमुच आज़माया: इस गाइड का URL, आपकी GPX और आपकी तस्वीरें देने पर वह सैर का पूरा पेज HTML और तस्वीरों की zip के रूप में बना देता है। यह भारत समेत करीब 190 देशों और क्षेत्रों में उपलब्ध है (EEA, यूनाइटेड किंगडम, स्विट्ज़रलैंड और नाइजीरिया में नहीं; 18 साल से ऊपर, पर्सनल Google अकाउंट, Gemini हिस्ट्री ऑन)। यानी भारत में, जहाँ Muse अभी नहीं है, यह रास्ता काम करता है। बस दिसंबर 2026 तक Gemini अपलोड खुद नहीं कर सकता, इसलिए तैयार zip अपने मुफ़्त सर्वर पर खुद डालें।
+
+[12 दिसंबर 2026 को जाँचा गया] हमने Manus के मुफ़्त प्लान को भी सचमुच आज़माया। इस गाइड का URL, एक GPX और तीन तस्वीरें देने पर उसने उदाहरण पर आधारित, चलने वाला सैर का पेज zip में बना दिया। फुल स्क्रीन में वह बड़ा होता है, तस्वीर हिलती है, और रास्ते पर 1, 2, 3 जैसे नंबर नहीं हैं। काम में 41 क्रेडिट लगे, जो मुफ़्त सीमा (रोज़ 300 क्रेडिट, महीने में 1,500 तक) के अंदर थे। बस हमारी जाँच में मुफ़्त प्लान ने कुल चार फ़ाइलें ही लीं (GPX और तीन तस्वीरें), और पाँचवीं फ़ाइल दूसरे टास्क में भी रुक गई। बहुत तस्वीरों वाली सैर के लिए यह तंग सीमा है। तस्वीरें HTML में डाली गई हैं और नक्शे के लिए इंटरनेट कनेक्शन चाहिए। समर्थित देशों की आधिकारिक सूची हम पुष्टि नहीं कर सके, इसलिए अपने देश के लिए Manus जो दिखाए, वही देखें। हमारी जाँच में FC2 का प्रबंधन पेज टाइमआउट के कारण नहीं खुला, इसलिए तैयार zip को मुफ़्त सर्वर पर खुद अपलोड करें।
 
 
 ## दो तरह के उपयोगकर्ता
@@ -1783,6 +1803,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 
 [تم التحقق في 12 ديسمبر 2026] جرّبنا فعلاً وضع المهام المجاني في Google Gemini: إذا أعطيته رابط هذا الدليل وملف GPX وصورك، يصنع صفحة المشي كاملة في ملف zip فيه HTML والصور. وهو متاح في نحو 190 دولة وإقليماً (ليس في المنطقة الاقتصادية الأوروبية ولا المملكة المتحدة ولا سويسرا ولا نيجيريا؛ 18 عاماً فأكثر، حساب Google شخصي، وسجلّ Gemini مفعَّل). لكن حتى ديسمبر 2026 لا يستطيع Gemini أن يرفعها بنفسه، فضع ملف zip الجاهز على خادمك المجاني بنفسك.
 
+[تم التحقق في 12 ديسمبر 2026] جرّبنا فعلاً أيضاً Manus في خطته المجانية. إذا أعطيته رابط هذا الدليل وملف GPX وثلاث صور، صنع صفحة مشي تعمل، مبنية على المثال، في ملف zip. تكبر في ملء الشاشة، وتتحرك الصورة، ولا توجد أرقام 1 و2 و3 على المسار. استخدم العمل 41 رصيداً، داخل الحد المجاني (300 رصيد في اليوم، وحتى 1,500 في الشهر). لكن في تجربتنا لم تقبل الخطة المجانية إلا أربعة ملفات في المجموع (ملف GPX وثلاث صور)، وتوقف ملف خامس حتى في مهمة أخرى. هذا حد ضيق لمشية فيها صور كثيرة. الصور مضمّنة في HTML، وتحتاج الخريطة إلى اتصال بالإنترنت. لم نستطع تأكيد قائمة رسمية بالدول المدعومة، فانظر ما يعرضه Manus نفسه لبلدك. وفي تجربتنا لم تفتح شاشة إدارة FC2 (انتهت مهلة الانتظار)، فارفع ملف zip الجاهز بنفسك إلى خादم مجاني.
+
 
 ## نوعان من المستخدمين
 
@@ -1966,6 +1988,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 [截至2026年12月11日] 这里用到的免费 AI——Muse（免费计划有上限）——可以在48个国家加香港使用：美国、加拿大、墨西哥、巴西、英国、欧盟27国、瑞士、挪威、冰岛、列支敦士登、日本、韩国、台湾、新加坡、澳大利亚、新西兰、沙特阿拉伯、阿拉伯联合酋长国、卡塔尔、科威特、巴林、阿曼，以及香港。其中包括新加坡、台湾和香港，但不包括中国大陆。能不能用，取决于你住在哪个国家，而不是你说什么语言。其他公司也有类似的工作型 AI，但大多收费。这份说明会随着可用国家增多而更新。
 
 [2026年12月12日确认] 我们实际试了 Google Gemini 的免费「任务」模式：把这份指南的网址、你的 GPX 和照片交给它，它能做出完整的散步页面（HTML 和照片的 zip）。Gemini 的任务在约190个国家和地区可用（EEA、英国、瑞士、尼日利亚除外；18岁以上、个人 Google 账号、开启 Gemini 历史记录；你所在的国家是否可用，请以 Gemini 的显示为准）。不过截至2026年12月，上传到服务器这一步 Gemini 还做不了，请把做好的 zip 自己放到免费服务器上。
+
+[2026年12月12日确认] 我们也实际试了 Manus 的免费计划。把这份指南的网址、一个 GPX 和三张照片交给它，它做出了以示例为基础、能运行的散步页面 zip。全屏时会变大，照片也会移动，路线上没有 1、2、3 这样的编号。这次工作用了 41 个点数，在免费额度（每天 300 个点数，每月最多 1,500 个）之内。不过在我们的测试中，免费计划总共只接受了四个文件（GPX 加三张照片），第五个文件换一个任务也被拦下。对照片很多的散步来说，这个限制很紧。照片嵌在 HTML 里，地图需要联网。我们没能确认官方的支持国家名单，所以你所在的国家是否可用，请以 Manus 的显示为准。在我们的测试中，FC2 的管理页面因超时没有打开，所以请把做好的 zip 自己上传到免费服务器。
 
 
 ## 两类使用者
