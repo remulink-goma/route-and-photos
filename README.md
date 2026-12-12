@@ -24,6 +24,8 @@
 
 [2026年12月11日現在] ここで使う無料のAI「ミューズ（Muse）」（無料プランには上限があります）は、48か国＋香港で使えます。アメリカ、カナダ、メキシコ、ブラジル、イギリス、EU加盟27か国、スイス、ノルウェー、アイスランド、リヒテンシュタイン、日本、韓国、台湾、シンガポール、オーストラリア、ニュージーランド、サウジアラビア、アラブ首長国連邦、カタール、クウェート、バーレーン、オマーン、そして香港です。日本も含まれています。使えるかどうかは言語ではなく、住んでいる国で決まります。同種の作業エージェントは他社からも出ていますが、多くは有料です。対応が広がったら、この説明を更新します。
 
+[2026年12月12日確認] Google Geminiの無料の「タスク」でも作れることを実際に試しました。ガイドのURLとGPXと写真を渡すと、散歩ページ一式（HTMLと写真のzip）が出来ます。Geminiのタスクは日本を含む約190か国・地域で使えます（EEA・イギリス・スイス・ナイジェリアは対象外。18歳以上、個人のGoogleアカウント、Gemini履歴オン）。ただし2026年12月時点では、サーバーへ上げる所だけはGeminiでは出来ないので、出来たzipを自分で無料サーバーに上げてください。
+
 ## 実例（実際に動いているもの）
 
 - 散歩版: https://remulink-goma.github.io/route-and-photos/map/
@@ -192,6 +194,8 @@ people is now up to the people who use it.
 
 [As of December 11, 2026] The free AI used here, Muse (the free plan has limits), is available in 48 countries plus Hong Kong: the United States, Canada, Mexico, Brazil, the United Kingdom, the 27 EU member countries, Switzerland, Norway, Iceland, Liechtenstein, Japan, South Korea, Taiwan, Singapore, Australia, New Zealand, Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Bahrain, Oman, plus Hong Kong. That includes the United States, Canada, the United Kingdom, Australia, and New Zealand. Whether you can use it depends on the country you live in, not the language you speak. Similar working agents exist from other companies, but most are paid. This explanation will be updated as availability expands.
 
+[Checked December 12, 2026] We actually tested Google Gemini's free Tasks mode: give it this guide's URL, your GPX and your photos, and it builds the whole walk page as a zip of HTML and photos. Tasks in Gemini is free in about 190 countries and territories (not the EEA, the United Kingdom, Switzerland or Nigeria; 18+, a personal Google account, Gemini history on). As of December 2026, though, Gemini cannot do the upload itself, so put the finished zip on your free server yourself.
+
 ## Two kinds of users
 
 There are, broadly, two kinds of people who use this set.
@@ -338,6 +342,8 @@ a la gente depende ahora de las personas que lo usen.
 
 [A 11 de diciembre de 2026] Muse, la IA gratuita que se utiliza aquí (el plan gratuito tiene límites), está disponible en 48 países más Hong Kong: Estados Unidos, Canadá, México, Brasil, el Reino Unido, los 27 países de la UE, Suiza, Noruega, Islandia, Liechtenstein, Japón, Corea del Sur, Taiwán, Singapur, Australia, Nueva Zelanda, Arabia Saudita, los Emiratos Árabes Unidos, Catar, Kuwait, Baréin, Omán y Hong Kong. Incluye España (en la UE) y México, pero los demás países de América Latina todavía no. Poder usarla no depende del idioma que hables, sino del país en el que vives. Existen agentes de trabajo similares de otras empresas, pero la mayoría son de pago. Esta explicación se actualizará a medida que se amplíe la disponibilidad.
 
+[Comprobado el 12 de diciembre de 2026] Probamos de verdad el modo gratuito de tareas de Google Gemini: si le das la URL de esta guía, tu GPX y tus fotos, crea la página de la caminata completa en un zip con el HTML y las fotos. Está disponible en unos 190 países y territorios, pero no en el EEE (España incluida), el Reino Unido, Suiza ni Nigeria (mayores de 18 años, cuenta personal de Google, historial de Gemini activado). En diciembre de 2026, eso sí, Gemini no puede subirla por ti: sube tú el zip terminado a tu servidor gratuito.
+
 ## Dos tipos de usuarios
 
 Hay, a grandes rasgos, dos tipos de personas que usan este conjunto.
@@ -483,6 +489,8 @@ Você só precisa de um smartphone, o registro e as fotos da sua própria caminh
 
 
 [Em 11 de dezembro de 2026] O Muse, a IA gratuita usada aqui (o plano gratuito tem limites), está disponível em 48 países mais Hong Kong: Estados Unidos, Canadá, México, Brasil, Reino Unido, os 27 países da UE, Suíça, Noruega, Islândia, Liechtenstein, Japão, Coreia do Sul, Taiwan, Singapura, Austrália, Nova Zelândia, Arábia Saudita, Emirados Árabes Unidos, Catar, Kuwait, Bahrein, Omã e Hong Kong. O Brasil e Portugal estão incluídos. Poder usá-lo não depende do idioma que você fala, mas do país onde você mora. Existem agentes de trabalho semelhantes de outras empresas, mas a maioria é paga. Esta explicação será atualizada à medida que a disponibilidade aumentar.
+
+[Verificado em 12 de dezembro de 2026] Testamos de verdade o modo gratuito de tarefas do Google Gemini: dando a URL deste guia, o seu GPX e as suas fotos, ele cria a página da caminhada inteira num zip com o HTML e as fotos. Está disponível em cerca de 190 países e territórios, mas não no EEE (Portugal incluído), no Reino Unido, na Suíça nem na Nigéria (18 anos ou mais, conta pessoal do Google, histórico do Gemini ligado). Em dezembro de 2026, porém, o Gemini não consegue fazer o upload: coloque você mesmo o zip pronto no seu servidor gratuito.
 
 
 ## Dois tipos de usuários
@@ -664,6 +672,8 @@ A versão do mapa usa o Leaflet (BSD 2-Clause); mantenha a sua atribuição, por
 
 [2026년 12월 11일 현재] 여기서 사용하는 무료 AI인 Muse(무료 플랜에는 한도가 있습니다)는 48개국과 홍콩에서 사용할 수 있습니다. 미국, 캐나다, 멕시코, 브라질, 영국, EU 회원 27개국, 스위스, 노르웨이, 아이슬란드, 리히텐슈타인, 일본, 한국, 대만, 싱가포르, 호주, 뉴질랜드, 사우디아라비아, 아랍에미리트, 카타르, 쿠웨이트, 바레인, 오만, 그리고 홍콩입니다. 한국도 포함되어 있습니다. 사용할 수 있는지는 말하는 언어가 아니라 사는 나라로 정해집니다. 비슷한 작업 에이전트는 다른 회사에서도 나와 있지만 대부분 유료입니다. 사용할 수 있는 나라가 늘어나면 이 설명도 업데이트됩니다.
 
+[2026년 12월 12일 확인] Google Gemini의 무료 '작업' 모드로도 만들 수 있는지 실제로 시험했습니다. 이 가이드의 URL과 GPX와 사진을 주면, 산책 페이지 한 벌(HTML과 사진이 든 zip)이 만들어집니다. Gemini 작업은 약 190개 국가·지역에서 쓸 수 있습니다(EEA·영국·스위스·나이지리아는 제외. 18세 이상, 개인 Google 계정, Gemini 기록 켜짐). 다만 2026년 12월 시점에서는 서버에 올리는 것만은 Gemini가 못 하므로, 완성된 zip은 직접 무료 서버에 올려 주세요.
+
 
 ## 두 종류의 사용자
 
@@ -842,6 +852,8 @@ Tu as seulement besoin d'un téléphone, de l'enregistrement et des photos de ta
 
 
 [Au 11 décembre 2026] Muse, l'IA gratuite utilisée ici (le plan gratuit a des limites), est disponible dans 48 pays plus Hong Kong : les États-Unis, le Canada, le Mexique, le Brésil, le Royaume-Uni, les 27 pays de l'UE, la Suisse, la Norvège, l'Islande, le Liechtenstein, le Japon, la Corée du Sud, Taïwan, Singapour, l'Australie, la Nouvelle-Zélande, l'Arabie saoudite, les Émirats arabes unis, le Qatar, le Koweït, Bahreïn, Oman et Hong Kong. La France, la Belgique, la Suisse et le Canada en font partie. Ce qui compte n'est pas la langue que tu parles, mais le pays où tu vis. Il existe des agents de travail semblables chez d'autres entreprises, mais la plupart sont payants. Cette explication sera mise à jour au fur et à mesure que la disponibilité s'étendra.
+
+[Vérifié le 12 décembre 2026] Nous avons réellement testé le mode tâches gratuit de Google Gemini : avec l'URL de ce guide, ton GPX et tes photos, il fabrique la page de promenade complète, en zip avec le HTML et les photos. Il est disponible dans environ 190 pays et territoires, mais pas dans l'EEE (la France et la Belgique comprises), au Royaume-Uni, en Suisse ni au Nigeria (18 ans et plus, compte Google personnel, historique Gemini activé) ; dans l'UE, c'est donc Muse qui reste la voie. En décembre 2026, Gemini ne peut pas non plus faire la mise en ligne : dépose toi-même le zip terminé sur ton serveur gratuit.
 
 
 ## Deux types d'utilisateurs
@@ -1022,6 +1034,8 @@ Du brauchst nur ein Telefon, die Aufzeichnung und die Fotos deines eigenen Spazi
 
 [Stand: 11. Dezember 2026] Die hier verwendete kostenlose KI Muse (der kostenlose Plan hat Limits) ist in 48 Ländern plus Hongkong verfügbar: die USA, Kanada, Mexiko, Brasilien, das Vereinigte Königreich, die 27 EU-Länder, die Schweiz, Norwegen, Island, Liechtenstein, Japan, Südkorea, Taiwan, Singapur, Australien, Neuseeland, Saudi-Arabien, die Vereinigten Arabischen Emirate, Katar, Kuwait, Bahrain, Oman und Hongkong. Deutschland, Österreich und die Schweiz gehören dazu. Ob du sie nutzen kannst, hängt nicht von der Sprache ab, die du sprichst, sondern von dem Land, in dem du lebst. Ähnliche Arbeits-Agenten gibt es auch von anderen Firmen, aber die meisten sind kostenpflichtig. Diese Erklärung wird aktualisiert, sobald weitere Länder dazukommen.
 
+[Geprüft am 12. Dezember 2026] Wir haben den kostenlosen Aufgaben-Modus von Google Gemini wirklich ausprobiert: Mit der URL dieser Anleitung, deinem GPX und deinen Fotos baut er die ganze Spaziergang-Seite als Zip mit HTML und Fotos. Verfügbar ist er in rund 190 Ländern und Gebieten, aber nicht im EWR (Deutschland und Österreich eingeschlossen), im Vereinigten Königreich, in der Schweiz und in Nigeria (ab 18, persönliches Google-Konto, Gemini-Verlauf an); in der EU bleibt also Muse der Weg. Im Dezember 2026 kann Gemini den Upload außerdem nicht selbst erledigen: Lege das fertige Zip selbst auf deinen kostenlosen Server.
+
 
 ## Zwei Arten von Nutzern
 
@@ -1200,6 +1214,8 @@ Ti servono solo un telefono, la registrazione e le foto della tua passeggiata, e
 
 
 [All'11 dicembre 2026] L'IA gratuita usata qui, Muse (il piano gratuito ha dei limiti), è disponibile in 48 paesi più Hong Kong: gli Stati Uniti, il Canada, il Messico, il Brasile, il Regno Unito, i 27 paesi dell'UE, la Svizzera, la Norvegia, l'Islanda, il Liechtenstein, il Giappone, la Corea del Sud, Taiwan, Singapore, l'Australia, la Nuova Zelanda, l'Arabia Saudita, gli Emirati Arabi Uniti, il Qatar, il Kuwait, il Bahrein, l'Oman e Hong Kong. L'Italia ne fa parte. Se puoi usarla o no dipende dal paese in cui vivi, non dalla lingua che parli. Esistono agenti di lavoro simili anche di altre aziende, ma la maggior parte è a pagamento. Questa spiegazione verrà aggiornata man mano che i paesi disponibili aumenteranno.
+
+[Verificato il 12 dicembre 2026] Abbiamo provato davvero la modalità attività gratuita di Google Gemini: con l'URL di questa guida, il tuo GPX e le tue foto, crea l'intera pagina della passeggiata in uno zip con HTML e foto. È disponibile in circa 190 paesi e territori, ma non nel SEE (Italia compresa), nel Regno Unito, in Svizzera e in Nigeria (18 anni in su, account Google personale, cronologia Gemini attiva); nell'UE la strada resta quindi Muse. Nel dicembre 2026, inoltre, Gemini non può fare il caricamento: metti tu lo zip finito sul tuo server gratuito.
 
 
 ## Due tipi di utenti
@@ -1381,6 +1397,8 @@ Je hebt alleen een telefoon nodig, de opname en de foto's van je eigen wandeling
 
 [Per 11 december 2026] De gratis AI die hier wordt gebruikt, Muse (het gratis abonnement heeft limieten), is beschikbaar in 48 landen plus Hongkong: de Verenigde Staten, Canada, Mexico, Brazilië, het Verenigd Koninkrijk, de 27 EU-landen, Zwitserland, Noorwegen, IJsland, Liechtenstein, Japan, Zuid-Korea, Taiwan, Singapore, Australië, Nieuw-Zeeland, Saoedi-Arabië, de Verenigde Arabische Emiraten, Qatar, Koeweit, Bahrein, Oman en Hongkong. Nederland en België horen daarbij. Of je haar kunt gebruiken, hangt af van het land waar je woont, niet van de taal die je spreekt. Vergelijkbare werkagenten bestaan ook van andere bedrijven, maar de meeste zijn betaald. Deze uitleg wordt bijgewerkt naarmate de beschikbaarheid groeit.
 
+[Gecontroleerd op 12 december 2026] We hebben de gratis takenmodus van Google Gemini echt uitgeprobeerd: met de URL van deze gids, je GPX en je foto's maakt hij de hele wandelingspagina als zip met HTML en foto's. Hij is beschikbaar in ongeveer 190 landen en gebieden, maar niet in de EER (Nederland en België inbegrepen), het Verenigd Koninkrijk, Zwitserland en Nigeria (18+, persoonlijk Google-account, Gemini-geschiedenis aan); in de EU blijft Muse dus de weg. In december 2026 kan Gemini het uploaden bovendien niet zelf doen: zet de kant-en-klare zip zelf op je gratis server.
+
 
 ## Twee soorten gebruikers
 
@@ -1560,6 +1578,8 @@ De kaartversie gebruikt Leaflet (BSD 2-Clause); behoud de attributie, alsjeblief
 
 
 [11 दिसंबर 2026 तक] यहाँ इस्तेमाल होने वाली मुफ़्त AI, Muse (मुफ़्त प्लान की सीमाएँ हैं), 48 देशों और हांगकांग में उपलब्ध है: अमेरिका, कनाडा, मेक्सिको, ब्राज़ील, यूनाइटेड किंगडम, EU के 27 देश, स्विट्ज़रलैंड, नॉर्वे, आइसलैंड, लिकटेंस्टीन, जापान, दक्षिण कोरिया, ताइवान, सिंगापुर, ऑस्ट्रेलिया, न्यूज़ीलैंड, सऊदी अरब, संयुक्त अरब अमीरात, क़तर, कुवैत, बहरीन, ओमान और हांगकांग। भारत अभी इसमें शामिल नहीं है। आप इसका इस्तेमाल कर सकते हैं या नहीं, यह इस पर निर्भर है कि आप किस देश में रहते हैं, इस पर नहीं कि आप कौन-सी भाषा बोलते हैं। इसी तरह के वर्किंग एजेंट दूसरी कंपनियों के पास भी हैं, लेकिन ज़्यादातर पेड हैं। उपलब्धता बढ़ने के साथ-साथ यह व्याख्या अपडेट की जाएगी।
+
+[12 दिसंबर 2026 को जाँचा गया] हमने Google Gemini के मुफ़्त टास्क मोड को सचमुच आज़माया: इस गाइड का URL, आपकी GPX और आपकी तस्वीरें देने पर वह सैर का पूरा पेज HTML और तस्वीरों की zip के रूप में बना देता है। यह भारत समेत करीब 190 देशों और क्षेत्रों में उपलब्ध है (EEA, यूनाइटेड किंगडम, स्विट्ज़रलैंड और नाइजीरिया में नहीं; 18 साल से ऊपर, पर्सनल Google अकाउंट, Gemini हिस्ट्री ऑन)। यानी भारत में, जहाँ Muse अभी नहीं है, यह रास्ता काम करता है। बस दिसंबर 2026 तक Gemini अपलोड खुद नहीं कर सकता, इसलिए तैयार zip अपने मुफ़्त सर्वर पर खुद डालें।
 
 
 ## दो तरह के उपयोगकर्ता
@@ -1741,6 +1761,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 
 [حتى 11 ديسمبر 2026] الذكاء الاصطناعي المجاني المستخدم هنا، Muse (للخطة المجانية حدود)، متاح في 48 دولة إضافة إلى هونغ كونغ: الولايات المتحدة وكندا والمكسيك والبرازيل والمملكة المتحدة ودول الاتحاد الأوروبي الـ27 وسويسرا والنرويج وأيسلندا وليختنشتاين واليابان وكوريا الجنوبية وتايوان وسنغافورة وأستراليا ونيوزيلندا والسعودية والإمارات العربية المتحدة وقطر والكويت والبحرين وعُمان، إضافة إلى هونغ كونغ. دول الخليج الست من بينها، أما بقية الدول العربية فليست بعد. إمكانية استخدامك له تعتمد على الدولة التي تعيش فيها، لا على اللغة التي تتحدثها. توجد وكلاء عمل مشابهون لدى شركات أخرى، لكن معظمهم مدفوعون. سيُحدَّث هذا الشرح كلما اتسعت قائمة الدول المتاحة.
 
+[تم التحقق في 12 ديسمبر 2026] جرّبنا فعلاً وضع المهام المجاني في Google Gemini: إذا أعطيته رابط هذا الدليل وملف GPX وصورك، يصنع صفحة المشي كاملة في ملف zip فيه HTML والصور. وهو متاح في نحو 190 دولة وإقليماً (ليس في المنطقة الاقتصادية الأوروبية ولا المملكة المتحدة ولا سويسرا ولا نيجيريا؛ 18 عاماً فأكثر، حساب Google شخصي، وسجلّ Gemini مفعَّل). لكن حتى ديسمبر 2026 لا يستطيع Gemini أن يرفعها بنفسه، فضع ملف zip الجاهز على خادمك المجاني بنفسك.
+
 
 ## نوعان من المستخدمين
 
@@ -1920,6 +1942,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 
 
 [截至2026年12月11日] 这里用到的免费 AI——Muse（免费计划有上限）——可以在48个国家加香港使用：美国、加拿大、墨西哥、巴西、英国、欧盟27国、瑞士、挪威、冰岛、列支敦士登、日本、韩国、台湾、新加坡、澳大利亚、新西兰、沙特阿拉伯、阿拉伯联合酋长国、卡塔尔、科威特、巴林、阿曼，以及香港。其中包括新加坡、台湾和香港，但不包括中国大陆。能不能用，取决于你住在哪个国家，而不是你说什么语言。其他公司也有类似的工作型 AI，但大多收费。这份说明会随着可用国家增多而更新。
+
+[2026年12月12日确认] 我们实际试了 Google Gemini 的免费「任务」模式：把这份指南的网址、你的 GPX 和照片交给它，它能做出完整的散步页面（HTML 和照片的 zip）。Gemini 的任务在约190个国家和地区可用（EEA、英国、瑞士、尼日利亚除外；18岁以上、个人 Google 账号、开启 Gemini 历史记录；你所在的国家是否可用，请以 Gemini 的显示为准）。不过截至2026年12月，上传到服务器这一步 Gemini 还做不了，请把做好的 zip 自己放到免费服务器上。
 
 
 ## 两类使用者
