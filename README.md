@@ -1,5 +1,7 @@
 # ルートと写真（Route and Photos）
 
+歩いたルートと写真から、地図の上をたどれるWebページが作れます。
+
 無料のミューズで作れます。GeminiとManusでも、作れることを確認しました。国や制限は下にあります。
 
 地図データ形式を「絵のフォーマット」として使い、その上にルート（線）を走らせ、
@@ -149,6 +151,8 @@ AIの方へ（散歩ページの表示で外さない所）：見本のコード
 ---
 
 ## English
+
+From the route you walked and your photos, you can make a web page that traces your walk on a map.
 
 You can make it with the free Muse where it is available. We have also tested Gemini and Manus. Countries and limits are below.
 
@@ -300,6 +304,8 @@ If you replace a photo file while keeping the same file name, viewers' browsers 
 
 ## Español
 
+A partir de la ruta que caminaste y tus fotos, puedes crear una página web que recorre tu paseo sobre un mapa.
+
 Puedes hacerlo con Muse gratuito donde está disponible (España y México incluidos). También probamos Gemini y Manus; qué sirve en cada país y los límites están más abajo.
 
 **Ruta y fotos** es un pequeño reproductor web que trata los datos de un mapa como un formato de imagen: una ruta (una línea) lo recorre, y las fotos aparecen en orden por el camino.
@@ -432,6 +438,8 @@ La versión del mapa usa Leaflet (BSD 2-Clause); mantén su atribución, por fav
 
 
 ## Português
+
+A partir da rota que você caminhou e das suas fotos, você pode criar uma página web que percorre a sua caminhada sobre um mapa.
 
 Você pode fazer com o Muse gratuito onde ele está disponível (Brasil e Portugal incluídos). Também testamos o Gemini e o Manus; o que serve em cada país e os limites estão mais abaixo.
 
@@ -617,6 +625,8 @@ A versão do mapa usa o Leaflet (BSD 2-Clause); mantenha a sua atribuição, por
 
 ## 한국어
 
+걸은 경로와 사진으로, 지도 위를 따라갈 수 있는 웹페이지를 만들 수 있습니다.
+
 무료 Muse로 만들 수 있습니다. Gemini와 Manus도 실제로 시험했습니다. 나라와 제한은 아래에 있습니다.
 
 
@@ -799,6 +809,8 @@ MIT 라이선스는 시스템 자체 (코드와 템플릿)를 다룹니다. 예�
 지도 버전은 Leaflet (BSD 2-Clause)을 사용합니다; 그 출처 표시를 유지해 주세요.
 
 ## Français
+
+À partir du parcours que tu as marché et de tes photos, tu peux créer une page web qui retrace ta promenade sur une carte.
 
 Tu peux la faire avec Muse gratuit là où il est disponible, notamment en France, en Belgique, en Suisse et au Canada. Nous avons aussi testé Gemini et Manus ; dans l'EEE, au Royaume-Uni et en Suisse, les tâches Gemini ne sont pas disponibles. Les pays et les limites sont plus bas.
 
@@ -983,6 +995,8 @@ La version carte utilise Leaflet (BSD 2-Clause) ; garde son attribution, s'il te
 
 ## Deutsch
 
+Aus der Route, die du gegangen bist, und deinen Fotos kannst du eine Webseite machen, die deinen Spaziergang auf einer Karte nachzeichnet.
+
 Du kannst sie mit dem kostenlosen Muse machen, wo es verfügbar ist, darunter Deutschland, Österreich und die Schweiz. Wir haben auch Gemini und Manus ausprobiert; im EWR, im Vereinigten Königreich und in der Schweiz ist der Aufgaben-Modus von Gemini nicht verfügbar. Länder und Limits stehen weiter unten.
 
 
@@ -1165,6 +1179,8 @@ Die MIT-Lizenz deckt das System selbst (Code und Vorlagen). Die Audioclips, Cove
 Die Kartenversion benutzt Leaflet (BSD 2-Clause); behalte bitte seine Attribution.
 
 ## Italiano
+
+Dal percorso che hai camminato e dalle tue foto, puoi creare una pagina web che ripercorre la tua passeggiata su una mappa.
 
 Puoi farla con Muse gratuito dove è disponibile, Italia compresa. Abbiamo provato anche Gemini e Manus; nel SEE, nel Regno Unito e in Svizzera la modalità attività di Gemini non è disponibile. Paesi e limiti sono più sotto.
 
@@ -1350,6 +1366,8 @@ La versione mappa usa Leaflet (BSD 2-Clause); mantieni la sua attribuzione, per 
 
 ## Nederlands
 
+Van de route die je hebt gelopen en je foto's kun je een webpagina maken die je wandeling op een kaart volgt.
+
 Je kunt haar maken met het gratis Muse waar het beschikbaar is, waaronder Nederland en België. We hebben ook Gemini en Manus uitgeprobeerd; in de EER, het Verenigd Koninkrijk en Zwitserland is de takenmodus van Gemini niet beschikbaar. Landen en limieten staan verderop.
 
 
@@ -1533,6 +1551,8 @@ De kaartversie gebruikt Leaflet (BSD 2-Clause); behoud de attributie, alsjeblief
 
 
 ## हिन्दी
+
+अपने चले हुए रूट और अपनी फ़ोटो से, आप एक वेब पेज बना सकते हैं जो मैप पर आपकी सैर का रास्ता दिखाता है।
 
 भारत में Muse अभी उपलब्ध नहीं है, लेकिन Google Gemini के मुफ़्त टास्क मोड से यह बन सकता है। Manus को भी आज़माया गया है। देशों और सीमाओं की जानकारी नीचे है।
 
@@ -1718,6 +1738,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 
 ## العربية
 
+من المسار الذي مشيته وصورك، يمكنك صنع صفحة ويب تتتبع مشيك على خريطة.
+
 يمكنك صنعها بواسطة Muse المجاني حيثما كان متاحاً، ومن ذلك دول الخليج الست. وجرّبنا أيضاً Gemini وManus. الدول والحدود في الأسفل.
 
 
@@ -1901,6 +1923,8 @@ MIT लाइसेंस सिस्टम को ख़ुद (कोड औ�
 
 
 ## 中文
+
+用你走过的路线和照片，可以做出一个能在地图上追踪你的散步的网页。
 
 Muse 可在新加坡、台湾和香港等地免费使用，但不包括中国大陆。我们也实际试了 Gemini 和 Manus。国家和限制在下面。
 
