@@ -2106,3 +2106,120 @@ MIT 许可证覆盖系统本身（代码和模板）。示例页面里的音频�
 
 
 地图版使用 Leaflet (BSD 2-Clause)；请保留它的署名。
+
+
+## Bahasa Indonesia
+
+Dari rute yang Anda lalui dan foto-foto Anda, Anda bisa membuat halaman web yang menelusuri jalan santai Anda di peta.
+
+Di Indonesia, Muse belum tersedia, tetapi halaman ini bisa dibuat dengan tugas Gemini yang gratis. Manus juga sudah dicoba. Negara dan batasannya ada di bawah.
+
+**Rute dan Foto** adalah pemutar web kecil yang memperlakukan data peta sebagai format gambar: sebuah rute (sebuah garis) berjalan melintasinya, dan foto muncul berurutan di sepanjang jalan.
+
+- Ini bermula sebagai cara menunjukkan jalan santai — rute di peta, dengan foto yang diambil di sepanjang jalan (`map/`).
+- Panggungnya tidak harus peta. Permukaan apa pun yang punya urutan (koordinat) bisa: `timeline/` meletakkan sampul album di sepanjang sumbu tahun sebagai gantinya.
+- Menyiapkan datanya — mengubah gambar menjadi format peta, menyelaraskan rute dan koordinatnya, meletakkan fotonya — dimaksudkan untuk dilakukan AI pihak yang menerima.
+- Yang berjalan di rutenya tidak harus foto. `album/` menyusun thumbnail video di sepanjang urutan lagu satu album; ketuk satu dan video lagu itu diputar. Seutas suara, yang disambung dari lagu-lagunya secara berurutan, juga bisa diputar mengikuti perjalanannya.
+
+Hanya itu operasinya:
+
+- Tekan putar dan rutenya (atau penunjuk linimasanya) berjalan.
+- Foto muncul berurutan selama pemutaran.
+- Ketuk foto untuk melihatnya dalam layar penuh; ketuk lagi untuk menutupnya.
+- Versi linimasa dan album juga bisa diseret di sepanjang garisnya; tepat satu kartu ditampilkan di setiap posisi.
+
+Halaman panduan dalam bahasa Indonesia: [Jadikan jalan santai Anda halaman web](https://remulinkgoma.web.fc2.com/id.html)
+
+### Contoh langsung
+
+- Jalan santai: https://remulink-goma.github.io/route-and-photos/map/
+- Linimasa: https://remulink-goma.github.io/route-and-photos/timeline/
+- Album: https://remulink-goma.github.io/route-and-photos/album/
+- Perkenalan semua album: https://remulink-goma.github.io/route-and-photos/albums-intro/
+- Contoh penempatan (halaman utama tiruan): https://remulink-goma.github.io/route-and-photos/top-sample.html
+
+Dipakai sungguhan di: [https://remu.jp/](https://remu.jp/) (jendela di halaman utama, dan setiap halaman yang dipakai)
+
+![Sebuah jalan santai (sistem Rute dan Foto)](images/map.jpg)
+Artikel perkenalan (dalam bahasa Jepang): [Qiita](https://qiita.com/remulink-goma/items/fcf1c94343aa78b56c22) / [Zenn](https://zenn.dev/remulink_goma/articles/8bc34230a31d59)
+Cerita pembuatannya di note promosi (dalam bahasa Jepang): [「ルートと写真」という仕組みを作りました](https://note.com/remulink_goma/n/n2d51f09fe441)
+
+## Tentang proyek ini
+
+**Rute dan Foto** adalah cara membangun halaman untuk jalan santai — dan, pada saat yang sama, usaha membuka pengembangan itu sendiri bagi semua orang.
+
+Pemrograman dulu hanya milik orang yang belajar dan memperoleh keterampilannya. Di sini caranya berbeda: manusia yang merancang dan memutuskan, dan AI orang itu sendiri yang mengerjakannya. Yang diserahkan bukan aplikasi jadi, melainkan rangkaian lengkap yang dapat diubah AI Anda sendiri menjadi hal yang sama.
+
+Yang Anda perlukan hanyalah ponsel pintar, catatan dan foto jalan santai Anda sendiri, dan rasa Anda sendiri tentang bagaimana tampilannya seharusnya. Halaman ini, dan sistemnya itu sendiri, dibuat persis dengan pembagian kerja itu. Apakah usaha ini sampai kepada orang kini terserah orang yang memakainya.
+
+## Ketersediaan (per Desember 2026)
+
+- Muse (gratis): 48 negara plus Hong Kong. Indonesia belum termasuk.
+- Tugas Gemini (gratis): sekitar 190 negara dan wilayah, termasuk Indonesia. Halaman bisa dibuat, tetapi mengunggahnya ke server harus Anda lakukan sendiri.
+- Manus (gratis): halaman bisa dibuat, tetapi lampiran hanya sampai 4 file, jadi sempit kalau fotonya banyak. Mengunggahnya harus Anda lakukan sendiri.
+
+## Dua jenis pengguna
+
+Secara garis besar, ada dua jenis orang yang memakai rangkaian ini.
+
+Jenis yang satu puas dengan contohnya apa adanya. Halaman jalan santai kebanyakan jenis ini: ikuti langkahnya, masukkan catatan dan foto Anda sendiri, dan keluarlah halaman dengan bentuk yang sama. Sedikitnya tempat untuk ragu adalah kebaikan bentuk ini.
+
+Jenis yang lain bermula dengan niat mengubah hal-hal dengan caranya sendiri. "Semua Album," "Contoh Album," dan "Linimasa Album" milik musisi adalah jenis ini: ini bermula dari memutuskan bagaimana menyajikan katalog lagu Anda sendiri. Contohnya diserahkan bukan sebagai bentuk jadi, melainkan sebagai titik awal.
+
+Tidak ada yang di atas yang lain. Percabangan di pintu masuk — membuatnya seperti contohnya, atau mengubahnya dengan cara Anda sendiri — persis kedua jenis ini. Manusia memutuskan, AI membangun: pembagian itu sama untuk kedua jenis orang.
+
+### Cara menggunakannya
+
+Berikan seluruh folder ini kepada AI Anda sendiri (agen yang dapat bekerja dengan kode dan file; di Indonesia, tugas Gemini) bersama data Anda, dan mintalah ia membangun punya Anda. Data di dalam contohnya adalah spesifikasinya — tidak ada buku panduan tersendiri.
+
+Jika Anda tidak yakin apa yang harus diminta dulu, berikan teks permintaan ini kepada AI Anda apa adanya. Sistem ini sendiri dibangun dengan pembagian kerja yang sama — rancangan dan keputusan oleh manusia, pengerjaan oleh AI. Ini bukan aplikasi yang selesai ketika Anda memasukkan data. Ini pengembangan bersama AI, itu sendiri.
+
+```
+Anda adalah pelaksana sistem "Rute dan Foto". Rancangan dan keputusannya milik saya (manusianya); pengerjaannya milik Anda.
+
+Pertama, bacalah README di folder ini. Lalu jalankan contohnya (halaman peta di map/) dan periksalah apa yang terjadi ketika tombol putar ditekan.
+
+Setelah itu, bangunlah satu halaman dengan data saya. Saya akan menyediakan:
+- file rute (TCX, GPX, atau file apa pun yang di dalamnya tercatat rute)
+- beberapa foto yang diambil di sepanjang jalan
+
+Sebelum kita mulai, tanyakan kepada saya mana yang saya sukai: cara mudah — menyalin halaman contoh apa adanya dan hanya mengganti data saya — atau membangunnya dengan cara saya sendiri, mengubah hal-hal sambil jalan. Tanyakan juga kepada saya, sebelum kita mulai, apa yang harus terjadi dengan halaman jadinya: melihatnya hanya di dalam ponsel saya, atau membuat tempat hosting agar orang lain juga bisa melihatnya. Jika saya memilih bentuk hanya-di-ponsel, masukkan foto dan datanya ke dalam satu file HTML dan berikan kepada saya — bentuk yang bisa saya simpan dan buka begitu saja untuk dilihat (bentuk ini terkonfirmasi di Android; di iPhone belum diuji, jadi kami tidak tahu apakah bentuk itu bekerja. Jika tidak bekerja, pandu saya ke bentuk hosting seperti Neocities atau GitHub Pages sebagai gantinya, dan beri tahu saya untuk melaporkan bagaimana hasilnya di komentar video perkenalan atau tempat serupa). Beri tahu saya juga bahwa komentarnya bisa ditulis oleh saya atau oleh Anda. Jika saya memilih hosting lalu memilih pribadi (dilindungi kata sandi), letakkan semua file halamannya di dalam area yang dilindungi kata sandi, dan beri tahu saya dengan jujur bahwa kunci ini kunci sederhana, bukan keamanan yang kuat. Jika saya memilih cara mudah, pakailah mekanisme contohnya persis apa adanya dan selesaikan hanya dengan mengganti data saya. Jika saya belum punya bahannya, memandu saya juga tugas Anda. Tunjukkan kepada saya aplikasi pencatat yang dapat mengekspor rutenya sebagai file (di Android, misalnya Geo Tracker; di iPhone, misalnya GPX Tracker), dan beri tahu saya untuk pergi jalan santai, mencatat rutenya, dan mengambil foto di sepanjang jalan. Untuk mengekspor data jalan santainya, carilah bagaimana mengekspor dari aplikasi yang saya pakai, lalu tanyakan kepada saya bagaimana saya ingin melanjutkannya. Jika saya memilih bentuk hosting, maka untuk akun hosting itu, pandu saya hanya melalui langkah-langkah pembuatan akunnya. Akun dibuat oleh tangan saya sendiri. Akun adalah sesuatu yang saya buat; bukan sesuatu yang dibuat AI. Jangan pernah membuat akun itu untuk saya. AI yang membuat akun sendiri tidak dapat diterima secara sosial. Jika Anda dapat masuk dan memasangnya, seperti Muse di negara tempatnya tersedia, ketika memandu saya melalui penyiapan akun, tanyakan kepada saya: "Tolong buat akunnya sendiri. Setelah ada, jika Anda memberi tahu saya ID-nya, saya akan masuk dan mengerjakan penyiapan dan penempatan filenya untuk Anda. Bolehkah?" Setelah akun itu ada, saya akan memberi tahu Anda ID-nya (alamat emailnya). Tanpa diberi tahu ID-nya, Anda tidak dapat masuk dan mengambil alih. Masuklah dengan ID yang saya berikan dan ambil alih dari sana — itu memang lebih mudah. Penyiapan halaman web dan penempatan file juga pekerjaan pihak Anda. Jika Anda tidak dapat mengunggah, seperti tugas Gemini atau Manus, berikan file jadinya kepada saya dan pandu saya mengunggahnya sendiri. Tunjukkan kepada saya halaman jadinya. Jika ada yang tampak kurang pas, saya akan mengatakannya. Ketika saya punya dua halaman jalan santai atau lebih, tunjukkan dulu kepada saya halaman daftar contohnya ("Jalan santai sampai sekarang"), agar saya bisa melihat bahwa daftar seperti itu sudah ada. Lalu tanyakan kepada saya apakah saya ingin halaman daftar jalan santai saya, yang ditautkan dari halaman utama, seperti contohnya. Jika saya mengatakan ya, bangunlah halaman daftar saya mengikuti bentuk contohnya. Jika saya mengatakan saya ingin membangun pameran musik — perkenalan semua album, contoh album, atau linimasa album — bangunlah dari data lagu saya, mengikuti bentuk contohnya. Pemakaian ini belum menjalani uji konfirmasi. Jika berhasil, tolong beri tahu saya untuk melaporkannya di komentar video perkenalan atau tempat serupa, agar dapat dicerminkan di halaman panduan. Beri tahu saya juga bahwa komentarnya bisa ditulis oleh saya atau oleh Anda.
+
+Aturan:
+1. Salinlah mekanismenya (kode dan gayanya) dari contohnya apa adanya dan ganti datanya saja. Jangan menambal hal-hal sampai berbentuk; menyalin hal yang benar adalah prinsipnya.
+2. Posisi foto tidak perlu tempat pengambilan yang tepat; sebarkanlah secara merata menurut pecahan jarak totalnya. Sistem ini untuk dilihat dan dinikmati, bukan untuk mengukur. Utamakan "tidak ada yang terasa kurang pas" daripada ketepatan.
+3. Tampilan yang bergerak (peta memperbesar selama pemutaran dan foto muncul berurutan) juga yang menjaga agar posisi perkiraannya tidak disadari. Jangan menghilangkannya.
+4. Jangan menambahkan fitur tambahan. Standar rancangannya adalah: sederhana, lembut, dan tampak menyenangkan.
+5. Ujilah halaman jadinya dengan rangkaian data yang pendek dulu, lalu lanjutkan ke data sungguhannya.
+6. Ketika memberikan URL, sajikanlah sebagai tautan yang bisa diketuk, bukan sebagai alamat yang dituliskan dalam teks. Jangan membuat orangnya membukanya di peramban sendiri.
+
+Jika ada yang tidak jelas, tanyakan kepada saya alih-alih menebak.
+Jika ada yang tidak bekerja (contohnya tidak mau berjalan, bentuk datanya tidak cocok, dan sebagainya), jangan mengarang perbaikan — kembalilah dulu dan bacalah lagi bagian README yang bersangkutan.
+```
+
+- `map/`: versi peta. Rute dan fotonya tertanam di HTML sebagai data.
+  - Rutenya adalah urutan koordinat dengan jarak kumulatif. Jika TCX Anda tidak punya jarak per titik, mintalah jarak itu dihitung dari koordinatnya.
+  - Dalam TCX MapMyWalk, posisi dan jarak tercatat dalam titik jalur terpisah yang bergantian. Interpolasikan aliran jaraknya menurut waktu dan tetapkan pada posisinya. Menghitung jarak dari koordinat saja melampaui (kira-kira +14% dalam contoh kami). Nama tempat di subjudul dan keterangan fotonya tidak ada di TCX: nama tempat adalah keputusan pembuatnya, dan keterangannya ditulis dari melihat fotonya, atau dikonfirmasikan kepada pemiliknya.
+  - Setiap foto membawa `frac` (posisinya di sepanjang rute, 0–1) dan `pos` (lintang/bujur titik rute pada pecahan itu). Tampilannya terpicu pada titik rute terdekat dengan `pos`.
+  - Bawaan yang baik untuk `frac` adalah pembagian merata menurut urutan foto (untuk 2 foto, kira-kira 1/3 dan 2/3). Suasana di atas ketepatan.
+- `timeline/`: versi linimasa. Datanya adalah `albums.json` (daftar tahun, judul, nama file gambar). Gambarnya masuk ke `jackets/`, dan urutan daftar adalah urutan tampilan.
+- `album/`: versi album. Datanya adalah daftar lagu di dalam HTML (judul, ID video YouTube, detik mulai per lagu). Mengetuk thumbnail memutar video lagu itu selama 15 detik dari titik mulainya, lalu kembali ke layar rute dengan sendirinya (videonya sendiri tidak punya kendali). Suara selama perjalanan adalah satu file audio yang disambung sebelumnya (`bg4.mp3` dalam contohnya), yang diputar selaras dengan posisinya. Gambar sampul albumnya (`jacket.jpg`) terletak di bawah panggungnya.
+- `albums-intro/`: versi perkenalan semua album — susunan linimasa ditambah "suara yang berjalan" versi album. Datanya adalah daftar album di dalam HTML (tahun, judul, lagu pertama, gambar sampul, ID daftar putar YouTube). Suara selama perjalanan adalah satu file yang disambung sebelumnya (`bg.mp3`) berisi 4 detik dari lagu pertama setiap album. Mengetuk sampul memutar 15 detik lagu pertama album itu (file audionya di `clips/`). Sampul album saat ini terletak besar dan buram di bawah panggungnya sebagai latar.
+- Urutan foto adalah urutan nama file / urutan daftar, dan itulah urutan tampilannya.
+- Setiap contoh datang dalam dua bentuk: `index.html` (halaman penuh) dan `embed.html` (versi ringkas untuk disematkan sebagai "jendela" di halaman lain).
+- `top-sample.html` adalah halaman utama tiruan yang menunjukkan bagaimana jendelanya diletakkan di halaman sungguhan. Jendela di halaman utama remu.jp adalah `embed.html` yang disematkan dengan iframe.
+
+```html
+<iframe src="embed.html" style="width:100%;max-width:640px;height:520px;border:1px solid #cccccc" title="Rute dan Foto"></iframe>
+```
+
+Untuk AI (hal yang jangan sampai terlewat dalam cara halaman jalan santai ditampilkan): pendekatan dasarnya adalah menyalin kode contoh apa adanya. Bahkan jika Anda membangunnya ulang, tunjukkan fotonya dalam satu kartu di dalam peta, dan setiap kali fotonya berganti, gerakkan kartunya dengan mulus ke tempat yang menyembunyikan rute dan posisi saat ini sesedikit mungkin. Jangan menetapkannya di satu tempat. Jangan meletakkan nomor foto (1, 2, 3…), penanda foto, atau cincin pada rutenya; satu-satunya hal di atasnya adalah titik pejalan yang bergerak. Di layar PC yang lebar atau dalam layar penuh, jangan menjebak halamannya pada lebar tetap: biarkan peta dan kartu fotonya membesar mengikuti area tampilan.
+
+### Kredit dan lisensi
+
+Oleh Remu Link–Goma. Rancangan dan keputusan oleh Remu Link; pengerjaan oleh AI-nya, Goma (Muse).
+
+Lisensi MIT — lihat `LICENSE`. Pakai, ubah, bagikan dengan bebas.
+Lisensi MIT mencakup sistemnya itu sendiri (kode dan templat). Klip audio, gambar sampul, dan foto di halaman contoh hanya pratinjau; hak ciptanya tetap milik Remu Link dan tidak tercakup Lisensi MIT (lihat `NOTICE`).
+
+Versi petanya memakai Leaflet (BSD 2-Clause); tolong pertahankan atribusinya.
